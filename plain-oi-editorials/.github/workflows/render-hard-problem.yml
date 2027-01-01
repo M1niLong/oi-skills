@@ -1,0 +1,49 @@
+name: Render Hard Problem Visual
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/visual-compiler/v2/**'
+      - 'references/training/qoj4881-complexity-v2.md'
+      - 'references/visual-render-training.md'
+      - 'plugin.json'
+      - '.codex-plugin/plugin.json'
+      - '.github/workflows/render-hard-problem.yml'
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install deterministic render dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y graphviz librsvg2-bin fonts-noto-cjk fonts-noto-core
+          npm install -g mathjax-full
+          npm install --no-save @resvg/resvg-js
+          fc-cache -f
+      - name: Run correspondence regression
+        run: node scripts/visual-compiler/v2/hard_problem_correspondence_test.mjs
+      - name: Run semantic regression
+        run: node scripts/visual-compiler/v2/semantic_scene_test.mjs
+      - name: Run geometry preservation regression
+        run: node scripts/visual-compiler/v2/geometry_preservation_test.mjs
+      - name: Render production benchmark
+        run: |
+          mkdir -p artifacts
+          node scripts/visual-compiler/v2/examples/render_hard_problem_benchmark.mjs \
+            scripts/visual-compiler/v2/examples/hard-problem-complexity.json \
+            artifacts/qoj4881-hard-problem-2.5.18.svg \
+            artifacts/qoj4881-hard-problem-2.5.18.png \
+            artifacts/qoj4881-hard-problem-2.5.18.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qoj4881-hard-problem-2.5.18
+          path: artifacts/
+          if-no-files-found: error

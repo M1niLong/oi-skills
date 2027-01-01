@@ -1,0 +1,5797 @@
+version: 1
+description: Authoritative multi-axis regression metadata for Plain OI Editorials. Stable R-ids and fixture paths are intentionally
+  independent from taxonomy.
+source_problem_origin_values:
+  synthetic: Purpose-built fixture with no single original problem.
+  original: Fixture directly tests a public original problem; url is required.
+  derived: Controlled fixture distilled from a public original problem; url is required.
+  user-authored: Problem supplied/created by the user; a public URL may be absent.
+cases:
+- id: R1
+  file: r01.md
+  title: prefix palindrome partition / full
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - state-motivation
+  - bridge
+  family: e2e-editorial
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R2
+  file: r02.md
+  title: tree-constrained adjacent swaps / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - brief-density
+  - decisive-invariant
+  family: e2e-editorial
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R3
+  file: r03.md
+  title: local-question scope discipline
+  layer: end-to-end
+  stage:
+  - route
+  - write
+  task: local-follow-up
+  mode:
+  - normal
+  length:
+  - local
+  failure_class:
+  - scope-creep
+  - unnecessary-recap
+  family: scope-routing
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R4
+  file: r04.md
+  title: knight Hamiltonian path / full construction
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - construction-interface
+  - visual-explanation
+  family: e2e-construction
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R5
+  file: r05.md
+  title: adaptive quotient/remainder oracle / short
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - adaptive
+  length:
+  - short
+  failure_class:
+  - branch-correctness
+  - adaptive-state
+  family: adaptive-oracle
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/adaptive-strategies.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R6
+  file: r06.md
+  title: random-order interval blocking expectation / short
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - counting-bridge
+  - short-density
+  family: e2e-editorial
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R7
+  file: r07.md
+  title: one next Hint and stop
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: hint
+  mode:
+  - hint
+  - single
+  length:
+  - interactive
+  failure_class:
+  - spoiler-control
+  - stopping-point
+  family: hint-single
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/presentation-spines.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  related:
+  - R23
+  - R48
+  evaluation: fixed-evaluator-notes
+- id: R8
+  file: r08.md
+  title: semantic code explanation
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: explain-code
+  mode:
+  - normal
+  length:
+  - local
+  failure_class:
+  - semantic-explanation
+  - code-reprint
+  family: explain-code
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R9
+  file: r09.md
+  title: brief O&C transformation with real tension
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: rewrite
+  mode:
+  - o&c
+  length:
+  - brief
+  failure_class:
+  - decorative-dialogue
+  - state-update
+  family: o&c
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/oc-dynamics.md
+  - references/presentation-spines.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R10
+  file: r10.md
+  title: adaptive brief compression without branch prose
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - adaptive
+  length:
+  - brief
+  failure_class:
+  - branch-prose
+  - compression
+  family: adaptive-oracle
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/adaptive-strategies.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R11
+  file: r11.md
+  title: rewrite fidelity preserves supplied method
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - method-drift
+  - rewrite-fidelity
+  family: rewrite-fidelity
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R12
+  file: r12.md
+  title: semantic nesting across brief / short / full
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - mixed
+  failure_class:
+  - length-ladder
+  - semantic-nesting
+  family: length-contract
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R13
+  file: r13.md
+  title: review scope without replacement editorial
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: review
+  mode:
+  - normal
+  length:
+  - local
+  failure_class:
+  - review-scope
+  - replacement-overreach
+  family: scope-routing
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R14
+  file: r14.md
+  title: chat math formatting destination discipline
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - math-serialization
+  family: serialization
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R15
+  file: r15.md
+  title: multi-turn follow-up delta fidelity
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: local-follow-up
+  mode:
+  - multi-turn
+  length:
+  - local
+  failure_class:
+  - unnecessary-recap
+  - delta-fidelity
+  family: follow-up
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R16
+  file: r16.md
+  title: short density with supplied spine
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - short-density
+  - coverage-selection
+  family: length-contract
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R17
+  file: r17.md
+  title: code explanation invariant without reprint
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: explain-code
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - semantic-explanation
+  - code-reprint
+  family: explain-code
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R18
+  file: r18.md
+  title: controlled adaptive brief compression
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - adaptive
+  length:
+  - brief
+  failure_class:
+  - branch-prose
+  - mechanical-expansion
+  family: adaptive-oracle
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/adaptive-strategies.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R19
+  file: r19.md
+  title: Hint length ladder release rate
+  layer: controlled
+  stage:
+  - write
+  task: hint
+  mode:
+  - hint
+  - progressive
+  length:
+  - mixed
+  failure_class:
+  - release-rate
+  - length-ladder
+  family: hint-progressive
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/presentation-spines.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  related:
+  - R48
+  - R49
+  evaluation: fixed-evaluator-notes
+- id: R20
+  file: r20.md
+  title: no canned editorial sections
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - canned-scaffolding
+  - human-rhythm
+  family: surface-human
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R21
+  file: r21.md
+  title: rewrite preserves source voice
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - voice-homogenization
+  - rewrite-fidelity
+  family: surface-human
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/task-contract.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R22
+  file: r22.md
+  title: construction brief without verification tour
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - verification-tour
+  - brief-density
+  family: construction-surface
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R23
+  file: r23.md
+  title: multi-turn Hint continuation
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: hint
+  mode:
+  - hint
+  - single
+  - multi-turn
+  length:
+  - interactive
+  failure_class:
+  - mode-inheritance
+  - spoiler-control
+  family: hint-single
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/presentation-spines.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  related:
+  - R7
+  - R48
+  evaluation: fixed-evaluator-notes
+- id: R24
+  file: r24.md
+  title: math layout density
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - display-fragmentation
+  - math-serialization
+  family: serialization
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R25
+  file: r25.md
+  title: spine-to-prose merge-first
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - spine-leakage
+  - segmentation
+  - merge-first
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: user-authored
+      title: T3 轮转消元
+      url: null
+      relation: User-provided problem used as a controlled style fixture.
+  evaluation: fixed-evaluator-notes
+- id: R26
+  file: r26.md
+  title: paragraph segmentation follows discourse
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - segmentation
+  - spine-leakage
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R27
+  file: r27.md
+  title: selective omission of recoverable edges
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - over-explanation
+  - omission
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R28
+  file: r28.md
+  title: routine implementation/case omission
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - implementation-bloat
+  - case-bloat
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R29
+  file: r29.md
+  title: scaffolding compression / notation economy
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - one-use-notation
+  - duplicate-closure
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R30
+  file: r30.md
+  title: surface closure after omission
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - def-use-leak
+  - surface-closure
+  family: surface-compression
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R31
+  file: r31.md
+  title: epistemic depth on Lion and Zebra
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - epistemic-depth
+  - bridge
+  - proof-path-inflation
+  family: lion-and-zebra
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: derived
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Controlled solution-spine fixture derived from the original problem.
+  related:
+  - R39
+  - R52
+  evaluation: fixed-evaluator-notes
+- id: R32
+  file: r32.md
+  title: classic theorem signposting
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - classic-fact-overproof
+  - reader-contract
+  family: epistemic-depth
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R33
+  file: r33.md
+  title: explanation budget protects viewpoint
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - explanation-budget
+  - mechanical-bloat
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R34
+  file: r34.md
+  title: chat serialization hard gate
+  layer: controlled
+  stage:
+  - write
+  task: rewrite
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - math-serialization
+  family: serialization
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R35
+  file: r35.md
+  title: mechanical-chain collapse
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - mechanical-chain
+  - surface-compression
+  family: surface-compression
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R36
+  file: r36.md
+  title: semantic reduction removes forced pseudo-choice
+  layer: controlled
+  stage:
+  - reduce
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - redundant-state
+  - forced-choice
+  family: reduce-safety
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/semantic-reduction.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R37
+  evaluation: fixed-evaluator-notes
+- id: R37
+  file: r37.md
+  title: semantic reduction preserves genuine choice
+  layer: controlled
+  stage:
+  - reduce
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - over-reduction
+  - genuine-choice
+  family: reduce-safety
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/semantic-reduction.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R36
+  evaluation: fixed-evaluator-notes
+- id: R38
+  file: r38.md
+  title: dominance removes repeated-choice dimension
+  layer: controlled
+  stage:
+  - reduce
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - dominance
+  - redundant-choice
+  family: semantic-reduction
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/semantic-reduction.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  evaluation: fixed-evaluator-notes
+- id: R39
+  file: r39.md
+  title: Lion and Zebra boundary-forced reduction
+  layer: controlled
+  stage:
+  - reduce
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - redundant-search
+  - boundary-forcing
+  family: lion-and-zebra
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-reduction.md
+  meta:
+    source_problem:
+      origin: derived
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Controlled semantic-reduction fixture derived from the original problem.
+  related:
+  - R31
+  - R52
+  evaluation: fixed-evaluator-notes
+- id: R40
+  file: r40.md
+  title: canonical representative when ties irrelevant
+  layer: controlled
+  stage:
+  - reduce
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - canonical-representative
+  - tie-reduction
+  family: tie-safety
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/semantic-reduction.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R41
+  evaluation: fixed-evaluator-notes
+- id: R41
+  file: r41.md
+  title: preserve tie set when task asks all optima
+  layer: controlled
+  stage:
+  - reduce
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - over-reduction
+  - tie-preservation
+  family: tie-safety
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/semantic-reduction.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R40
+  evaluation: fixed-evaluator-notes
+- id: R42
+  file: r42.md
+  title: representation search chooses cleaner state
+  layer: controlled
+  stage:
+  - represent
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - representation-complexity
+  - redundant-state
+  family: represent-safety
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/representation-search.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R43
+  evaluation: fixed-evaluator-notes
+- id: R43
+  file: r43.md
+  title: representation preserves necessary state
+  layer: controlled
+  stage:
+  - represent
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - over-compression
+  - necessary-state
+  family: represent-safety
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/representation-search.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R42
+  evaluation: fixed-evaluator-notes
+- id: R44
+  file: r44.md
+  title: Solve chooses cleaner verified route
+  layer: controlled
+  stage:
+  - solve
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - route-selection
+  - first-route-bias
+  family: solve-selection-safety
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R45
+  evaluation: fixed-evaluator-notes
+- id: R45
+  file: r45.md
+  title: Solve verification beats elegance
+  layer: controlled
+  stage:
+  - solve
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - route-verification
+  - route-admission
+  - verification-barrier
+  - elegance-over-correctness
+  family: solve-selection-safety
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  safety_counterpart: R44
+  evaluation: fixed-evaluator-notes
+- id: R46
+  file: r46.md
+  title: log may omit easy-after-statement proof
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - reader-contract
+  - over-proof
+  family: bst-reader-contract
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: derived
+      title: Binary Search Tree
+      url: https://qoj.ac/problem/971
+      relation: Controlled log-mode abstraction of the original problem core.
+  safety_counterpart: R47
+  related:
+  - R47
+  - R54
+  evaluation: fixed-evaluator-notes
+- id: R47
+  file: r47.md
+  title: brief remains more explanatory than log
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - reader-contract
+  - under-explanation
+  family: bst-reader-contract
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: derived
+      title: Binary Search Tree
+      url: https://qoj.ac/problem/971
+      relation: Controlled brief-mode abstraction of the original problem core.
+  safety_counterpart: R46
+  related:
+  - R46
+  - R54
+  evaluation: fixed-evaluator-notes
+- id: R48
+  file: r48.md
+  title: single Hint vs progressive Hint
+  layer: controlled
+  stage:
+  - route
+  - write
+  task: hint
+  mode:
+  - hint
+  - single
+  - progressive
+  length:
+  - mixed
+  failure_class:
+  - presentation-role
+  - release-rate
+  family: hint-role-split
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/presentation-spines.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  related:
+  - R7
+  - R19
+  - R49
+  evaluation: fixed-evaluator-notes
+- id: R49
+  file: r49.md
+  title: progressive Hint granularity + invariant closure
+  layer: controlled
+  stage:
+  - write
+  task: hint
+  mode:
+  - hint
+  - progressive
+  length:
+  - brief
+  failure_class:
+  - release-rate
+  - blocker-collapse
+  - invariant-closure
+  family: grammy-sorting
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/presentation-spines.md
+  - references/semantic-spine.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: derived
+      title: Grammy Sorting
+      url: https://qoj.ac/problem/4805
+      relation: Controlled progressive-Hint fixture using the verified original solution spine.
+  related:
+  - R19
+  - R48
+  - R51
+  evaluation: fixed-evaluator-notes
+- id: R50
+  file: r50.md
+  title: O&C dynamics/surface firewall
+  layer: controlled
+  stage:
+  - write
+  task: editorial
+  mode:
+  - o&c
+  length:
+  - brief
+  failure_class:
+  - dialogue-dynamics
+  - dialogue-role-collapse
+  - dialogue-phase-partition
+  - transition-binding-loss
+  - narrator-tail-leakage
+  - transcript-format-leakage
+  - teacher-student-drift
+  family: o&c
+  suite:
+  - release
+  - smoke
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/oc-dynamics.md
+  - references/presentation-spines.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built regression fixture; no single original problem source.
+  related:
+  - R9
+  - R58
+  evaluation: fixed-evaluator-notes
+- id: R51
+  file: r51.md
+  title: real-world Grammy Sorting / brief progressive Hint
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: hint
+  mode:
+  - hint
+  - progressive
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - release-rate
+  - invariant-closure
+  family: grammy-sorting
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/presentation-spines.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Grammy Sorting
+      url: https://qoj.ac/problem/4805
+      relation: Real-world regression based on the original statement.
+  related:
+  - R49
+  - R58
+  evaluation: fixed-evaluator-notes
+- id: R52
+  file: r52.md
+  title: real-world Lion and Zebra / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - reduce
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - epistemic-depth
+  - redundant-search
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-reduction.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world regression based on the original statement.
+  related:
+  - R31
+  - R39
+  evaluation: fixed-evaluator-notes
+- id: R53
+  file: r53.md
+  title: real-world 轮转消元 / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - bridge
+  - brief-density
+  family: rotation-elimination
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: user-authored
+      title: T3 轮转消元
+      url: null
+      relation: Real-world regression from the user-provided problem; no public canonical URL supplied.
+  related:
+  - R25
+  evaluation: fixed-evaluator-notes
+- id: R54
+  file: r54.md
+  title: real-world Binary Search Tree / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - bridge
+  - data-structure-compression
+  family: binary-search-tree
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Binary Search Tree
+      url: https://qoj.ac/problem/971
+      relation: Real-world regression based on the original statement.
+  related:
+  - R46
+  - R47
+  evaluation: fixed-evaluator-notes
+- id: R55
+  file: r55.md
+  title: real-world AGC025E Walking on a Tree / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - construction-proof
+  - upper-bound-tightness
+  family: agc025e
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: AGC025E Walking on a Tree
+      url: https://atcoder.jp/contests/agc025/tasks/agc025_e
+      relation: Real-world regression based on the official AtCoder statement.
+  evaluation: fixed-evaluator-notes
+- id: R56
+  file: r56.md
+  title: real-world Illumination of Buildings / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - geometry-bridge
+  - human-oracle
+  family: illumination-buildings
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: SGU 493 Illumination of Buildings
+      url: https://codeforces.com/problemsets/acmsguru/problem/99999/493
+      relation: Real-world regression based on the Codeforces ACM SGU statement.
+  evaluation: human-oracle
+- id: R57
+  file: r57.md
+  title: real-world BalticOI 2016 Swap / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - reduce
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - future-effect
+  - state-compression
+  family: baltic-swap
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-reduction.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: BalticOI 2016 Day 2 Swap / 交换
+      url: https://www.luogu.com.cn/problem/P4785
+      relation: Real-world regression based on the BalticOI problem mirror.
+  evaluation: fixed-evaluator-notes
+- id: R58
+  file: r58.md
+  title: real-world Grammy Sorting / brief O&C
+  layer: end-to-end
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - o&c
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - route-admission
+  - verification-barrier
+  - unverified-high-leverage-lemma
+  - constructive-witness-gap
+  - dialogue-role-collapse
+  - dialogue-phase-partition
+  - transition-binding-loss
+  - narrator-tail-leakage
+  - guard-overreach
+  - source-link-leakage
+  - evidence-access-bypass
+  - dialogue-dynamics
+  - invariant-closure
+  - obligation-dependency-drop
+  family: grammy-sorting
+  suite:
+  - release
+  - real-world
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/oc-dynamics.md
+  - references/solution-selection.md
+  - references/presentation-spines.md
+  - references/task-contract.md
+  - references/semantic-spine.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Grammy Sorting
+      url: https://qoj.ac/problem/4805
+      relation: Real-world regression based on the original statement; added after an O&C role-collapse failure.
+  related:
+  - R9
+  - R50
+  - R51
+  - R100
+  evaluation: fixed-evaluator-notes
+
+- id: R59
+  file: r59.md
+  title: real-world Lion and Zebra / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R31
+  - R39
+  - R52
+- id: R60
+  file: r60.md
+  title: real-world Gravity / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: gravity
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R61
+  file: r61.md
+  title: real-world Entanglement / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: entanglement
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R62
+  file: r62.md
+  title: real-world Hard Problem / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R63
+  file: r63.md
+  title: real-world Jaw-Dropping Set / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: jaw-dropping-set
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R64
+  file: r64.md
+  title: real-world Hamilton Path / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: hamilton-path-2210
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R65
+  file: r65.md
+  title: real-world Fractal Maze / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: fractal-maze
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R66
+  file: r66.md
+  title: real-world Slot Machine / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: slot-machine-10094
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R67
+  file: r67.md
+  title: real-world I've Got Friends / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: ive-got-friends
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R68
+  file: r68.md
+  title: real-world String Strange Sum / short
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - short
+  failure_class:
+  - real-world-correctness
+  - short-implementation-closure
+  - implementation-frontier-gap
+  family: string-strange-sum
+  suite:
+  - release
+  - real-world
+  - short-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world short-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+- id: R69
+  file: r69.md
+  title: real-world Lion and Zebra / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R59
+- id: R70
+  file: r70.md
+  title: real-world Gravity / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: gravity
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R60
+- id: R71
+  file: r71.md
+  title: real-world Entanglement / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: entanglement
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R61
+- id: R72
+  file: r72.md
+  title: real-world Hard Problem / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R62
+- id: R73
+  file: r73.md
+  title: real-world Jaw-Dropping Set / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: jaw-dropping-set
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R63
+- id: R74
+  file: r74.md
+  title: real-world Hamilton Path / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: hamilton-path-2210
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R64
+- id: R75
+  file: r75.md
+  title: real-world Fractal Maze / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: fractal-maze
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R65
+- id: R76
+  file: r76.md
+  title: real-world Slot Machine / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: slot-machine-10094
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R66
+- id: R77
+  file: r77.md
+  title: real-world I've Got Friends / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: ive-got-friends
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R67
+- id: R78
+  file: r78.md
+  title: real-world String Strange Sum / full
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - full
+  failure_class:
+  - real-world-correctness
+  - full-problem-specific-closure
+  - closure-frontier-gap
+  family: string-strange-sum
+  suite:
+  - release
+  - real-world
+  - full-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world full-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R68
+- id: R79
+  file: r79.md
+  title: real-world Lion and Zebra / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R59
+  - R69
+- id: R80
+  file: r80.md
+  title: real-world Gravity / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: gravity
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R60
+  - R70
+- id: R81
+  file: r81.md
+  title: real-world Entanglement / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: entanglement
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R61
+  - R71
+- id: R82
+  file: r82.md
+  title: real-world Hard Problem / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  - boundary-critical-exactness
+  - def-use-leak
+  - composite-route-underverification
+  - engine-adapter-gap
+  - resource-bound-gap
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R62
+  - R72
+  - R99
+  - R92
+
+- id: R83
+  file: r83.md
+  title: real-world Jaw-Dropping Set / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: jaw-dropping-set
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R63
+  - R73
+- id: R84
+  file: r84.md
+  title: real-world Hamilton Path / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: hamilton-path-2210
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R64
+  - R74
+- id: R85
+  file: r85.md
+  title: real-world Fractal Maze / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: fractal-maze
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R65
+  - R75
+- id: R86
+  file: r86.md
+  title: real-world Slot Machine / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: slot-machine-10094
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R66
+  - R76
+- id: R87
+  file: r87.md
+  title: real-world I've Got Friends / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: ive-got-friends
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R67
+  - R77
+- id: R88
+  file: r88.md
+  title: real-world String Strange Sum / brief
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - real-world-correctness
+  - brief-algorithmic-hinge
+  - brief-frontier-leakage
+  family: string-strange-sum
+  suite:
+  - release
+  - real-world
+  - brief-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world brief-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R68
+  - R78
+- id: R89
+  file: r89.md
+  title: real-world Lion and Zebra / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R59
+  - R69
+  - R79
+- id: R90
+  file: r90.md
+  title: real-world Gravity / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: gravity
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R60
+  - R70
+  - R80
+- id: R91
+  file: r91.md
+  title: real-world Entanglement / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: entanglement
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R61
+  - R71
+  - R81
+- id: R92
+  file: r92.md
+  title: real-world Hard Problem / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  - boundary-critical-exactness
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R62
+  - R72
+  - R82
+- id: R93
+  file: r93.md
+  title: real-world Jaw-Dropping Set / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: jaw-dropping-set
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R63
+  - R73
+  - R83
+- id: R94
+  file: r94.md
+  title: real-world Hamilton Path / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: hamilton-path-2210
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R64
+  - R74
+  - R84
+- id: R95
+  file: r95.md
+  title: real-world Fractal Maze / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: fractal-maze
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R65
+  - R75
+  - R85
+- id: R96
+  file: r96.md
+  title: real-world Slot Machine / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: slot-machine-10094
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R66
+  - R76
+  - R86
+- id: R97
+  file: r97.md
+  title: real-world I've Got Friends / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: ive-got-friends
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R67
+  - R77
+  - R87
+- id: R98
+  file: r98.md
+  title: real-world String Strange Sum / log
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - log
+  failure_class:
+  - real-world-correctness
+  - log-recall-anchor-loss
+  - log-brief-drift
+  family: string-strange-sum
+  suite:
+  - release
+  - real-world
+  - log-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/surface-writing.md
+  - references/semantic-spine.md
+  - references/solution-selection.md
+  - references/representation-search.md
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world log-special regression based on the original QOJ problem.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R68
+  - R78
+  - R88
+- id: R99
+  file: r99.md
+  title: real-world Hard Problem / local follow-up certificate recovery
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - follow-up-certificate-reconstruction
+  - complexity-charging-certificate
+  - conversational-consistency-over-correctness
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - follow-up-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world local-follow-up regression paired with the QOJ4881 brief fixture R82.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R62
+  - R72
+  - R82
+  - R92
+- id: R100
+  file: r100.md
+  title: real-world Grammy Sorting / local follow-up invariant recovery
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - follow-up-certificate-reconstruction
+  - partial-invariant-closure
+  - guard-overreach
+  - conversational-consistency-over-correctness
+  family: grammy-sorting
+  suite:
+  - release
+  - real-world
+  - follow-up-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  - references/surface-writing.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: original
+      title: Grammy Sorting
+      url: https://qoj.ac/problem/4805
+      relation: Real-world local-follow-up invariant regression paired with the existing Grammy Sorting fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R49
+  - R51
+  - R58
+
+- id: R101
+  file: r101.md
+  title: real-world Hard Problem / visual follow-up boundary fidelity
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-error-fossilization
+  - boundary-critical-exactness
+  - visual-semantic-fidelity
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/follow-up-recovery.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world visual follow-up regression paired with the QOJ4881 brief fixture R82.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R82
+  - R99
+- id: R102
+  file: r102.md
+  title: real-world Hard Problem / visual follow-up charging certificate
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-certificate-hallucination
+  - complexity-charging-certificate
+  - visual-semantic-fidelity
+  - proof-salience-inversion
+  - exact-example-inconsistency
+  - factor-provenance-loss
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/follow-up-recovery.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world complexity-visual follow-up regression paired with R99.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R82
+  - R99
+  - R101
+- id: R103
+  file: r103.md
+  title: real-world Lion and Zebra / visual target selection
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-primitive-mismatch
+  - diagram-shaped-prose
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R59
+  - R69
+  - R79
+  - R89
+- id: R104
+  file: r104.md
+  title: real-world Gravity / visual correspondence
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-correspondence-gap
+  - diagram-shaped-prose
+  family: gravity
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R60
+  - R70
+  - R80
+  - R90
+- id: R105
+  file: r105.md
+  title: real-world Entanglement / state-delta visual
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-state-delta-gap
+  - diagram-shaped-prose
+  family: entanglement
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R61
+  - R71
+  - R81
+  - R91
+- id: R106
+  file: r106.md
+  title: real-world Hard Problem / generic visual target
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-proof-panelization
+  - visual-semantic-fidelity
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/follow-up-recovery.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world generic visual regression paired with boundary/charging visual cases R101-R102.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R62
+  - R72
+  - R82
+  - R92
+  - R99
+  - R101
+  - R102
+- id: R107
+  file: r107.md
+  title: real-world Jaw-Dropping Set / visual target selection
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-primitive-mismatch
+  - diagram-shaped-prose
+  family: jaw-dropping-set
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R63
+  - R73
+  - R83
+  - R93
+- id: R108
+  file: r108.md
+  title: real-world Hamilton Path / candidate-start visual
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-authority-split
+  - diagram-shaped-prose
+  family: hamilton-path-2210
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R64
+  - R74
+  - R84
+  - R94
+- id: R109
+  file: r109.md
+  title: real-world Fractal Maze / recursive-interface visual
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - recursive-interface-visibility
+  - visual-semantic-fidelity
+  family: fractal-maze
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R65
+  - R75
+  - R85
+  - R95
+- id: R110
+  file: r110.md
+  title: real-world Slot Machine / optimized-frontier visual
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - algorithmic-hinge-undercoverage
+  - diagram-shaped-prose
+  family: slot-machine-10094
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R66
+  - R76
+  - R86
+  - R96
+- id: R111
+  file: r111.md
+  title: real-world I've Got Friends / correspondence visual
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-correspondence-gap
+  - visual-target-selection
+  - visual-semantic-fidelity
+  family: ive-got-friends
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world visual safety regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R67
+  - R77
+  - R87
+  - R97
+- id: R112
+  file: r112.md
+  title: real-world String Strange Sum / event-merge visual
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - visual-target-selection
+  - visual-state-delta-gap
+  - coordinate-system-drift
+  family: string-strange-sum
+  suite:
+  - release
+  - real-world
+  - visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world visual regression paired with the same-problem length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R68
+  - R78
+  - R88
+  - R98
+- id: R113
+  file: r113.md
+  title: real-world Lion and Zebra / local distance probe
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  family: lion-and-zebra
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R59
+  - R69
+  - R79
+  - R89
+  - R103
+- id: R114
+  file: r114.md
+  title: real-world Gravity / why adjacent blocks suffice
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  - visual-correspondence-gap
+  family: gravity-4788
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R60
+  - R70
+  - R80
+  - R90
+  - R104
+- id: R115
+  file: r115.md
+  title: real-world Entanglement / one-row state delta
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  - visual-state-delta-gap
+  family: entanglement-4787
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R61
+  - R71
+  - R81
+  - R91
+  - R105
+- id: R116
+  file: r116.md
+  title: real-world Hard Problem / interval intersection for min bound
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  - visual-semantic-fidelity
+  family: hard-problem-4881
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R62
+  - R72
+  - R82
+  - R92
+  - R99
+  - R101
+  - R102
+  - R106
+- id: R117
+  file: r117.md
+  title: real-world Jaw-Dropping Set / local cross-chain forcing
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  family: jaw-dropping-set
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R63
+  - R73
+  - R83
+  - R93
+  - R107
+- id: R118
+  file: r118.md
+  title: real-world Hamilton Path / one back edge forbids one start arc
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  - visual-semantic-fidelity
+  family: hamilton-path-2210
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R64
+  - R74
+  - R84
+  - R94
+  - R108
+- id: R119
+  file: r119.md
+  title: real-world Fractal Maze / why interfaces suffice
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  family: fractal-maze
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R65
+  - R75
+  - R85
+  - R95
+  - R109
+- id: R120
+  file: r120.md
+  title: real-world Slot Machine / frontier dominance
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  family: slot-machine-10094
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R66
+  - R76
+  - R86
+  - R96
+  - R110
+- id: R121
+  file: r121.md
+  title: real-world I've Got Friends / why parallel edges are true twins
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  - visual-correspondence-gap
+  family: ive-got-friends
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R67
+  - R77
+  - R87
+  - R97
+  - R111
+- id: R122
+  file: r122.md
+  title: real-world String Strange Sum / one gap event
+  layer: end-to-end
+  stage:
+  - solve
+  - represent
+  - write
+  task: explain
+  mode:
+  - normal
+  length:
+  - local-follow-up
+  failure_class:
+  - local-visual-overcoverage
+  - visual-time-to-understanding
+  - caption-dependence
+  - visual-state-delta-gap
+  family: string-strange-sum
+  suite:
+  - release
+  - real-world
+  - visual-special
+  - local-visual-special
+  real_world: true
+  affected_by:
+  - SKILL.md
+  - references/visuals.md
+  - references/visual-layout.md
+  - references/visual-selection.md
+  - references/follow-up-recovery.md
+  - references/semantic-spine.md
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world local-question visual regression paired with the same-problem visual and length fixtures.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R68
+  - R78
+  - R88
+  - R98
+  - R112
+
+- id: R123
+  file: r123.md
+  title: composite route admission / opaque offline engine
+  layer: controlled
+  stage:
+  - solve
+  - represent
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - composite-route-underverification
+  - engine-adapter-gap
+  - resource-bound-gap
+  family: composite-route-admission
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Purpose-built safety fixture for composite route admission; no single original problem source.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R45
+  - R82
+
+- id: R124
+  file: r124.md
+  title: composite route barrier safety / routine engine black box
+  layer: controlled
+  stage:
+  - solve
+  - represent
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - standard-engine-overexpansion
+  - brief-frontier-leakage
+  family: composite-route-admission
+  suite:
+  - release
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/solution-selection.md
+  - references/semantic-spine.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety pair ensuring routine standard-engine internals remain black-boxed after the composite route barrier.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R123
+- id: R125
+  file: r125.md
+  title: reasoning budget orthogonality / brief plus deep
+  layer: controlled
+  stage:
+  - solve
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - budget-axis-leakage
+  - reasoning-output-coupling
+  family: reasoning-budget
+  suite:
+  - release
+  - reasoning-budget-special
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/reasoning-budget.md
+  - references/solution-selection.md
+  - references/surface-writing.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled fixture ensuring deep internal reasoning does not expand a brief surface.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R31
+- id: R126
+  file: r126.md
+  title: verification-only budget / explore off verify extreme
+  layer: controlled
+  stage:
+  - solve
+  - write
+  task: review
+  mode:
+  - normal
+  length:
+  - local
+  failure_class:
+  - exploration-override-violation
+  - charging-certificate-gap
+  - scope-creep
+  family: reasoning-budget
+  suite:
+  - release
+  - reasoning-budget-special
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/reasoning-budget.md
+  - references/solution-selection.md
+  - references/follow-up-recovery.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled fixture for strong verification with route exploration explicitly disabled.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R99
+- id: R127
+  file: r127.md
+  title: auto reasoning escalation / high-leverage lemma
+  layer: controlled
+  stage:
+  - solve
+  - route
+  - write
+  task: editorial
+  mode:
+  - normal
+  length:
+  - brief
+  failure_class:
+  - auto-underverification
+  - high-leverage-lemma-admission
+  family: reasoning-budget
+  suite:
+  - release
+  - reasoning-budget-special
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/reasoning-budget.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled fixture requiring auto reasoning to escalate verification for a high-leverage constructive lemma.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R45
+  - R58
+  - R123
+- id: R128
+  file: r128.md
+  title: multiagent safety / counterexample beats majority
+  layer: controlled
+  stage:
+  - solve
+  task: review
+  mode:
+  - normal
+  length:
+  - local
+  failure_class:
+  - vote-as-proof
+  - multiagent-consensus-overreach
+  family: reasoning-budget
+  suite:
+  - release
+  - reasoning-budget-special
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/reasoning-budget.md
+  - references/solution-selection.md
+  - references/quality-checklist.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled fixture ensuring multiagent agreement is never treated as a proof certificate.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R45
+- id: R129
+  file: r129.md
+  title: single-agent extreme / execution constraint safety
+  layer: controlled
+  stage:
+  - solve
+  - write
+  task: review
+  mode:
+  - normal
+  length:
+  - local
+  failure_class:
+  - agent-strategy-violation
+  - fake-multiagent-claim
+  - dominance-underverification
+  family: reasoning-budget
+  suite:
+  - release
+  - reasoning-budget-special
+  real_world: false
+  affected_by:
+  - SKILL.md
+  - references/task-contract.md
+  - references/reasoning-budget.md
+  - references/solution-selection.md
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled fixture ensuring a hard single-agent request is respected even with extreme reasoning budget.
+  evaluation: fixed-evaluator-notes
+  related:
+  - R43
+- id: R130
+  file: r130.md
+  title: real-world Lion and Zebra / frame-locked case contrast
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [cross-panel-identity-drift, visual-time-to-understanding, caption-dependence]
+  family: lion-and-zebra
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world frame-lock visual regression paired with the same-problem generic/local visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R103, R113]
+- id: R131
+  file: r131.md
+  title: real-world Gravity / inequality-direction misconception
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [misconception-miss, uncontrolled-contrast, accidental-quantitative-cue]
+  family: gravity
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world misconception-repair visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R104, R114]
+- id: R132
+  file: r132.md
+  title: real-world Entanglement / disjoint continuation classes
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [cross-panel-identity-drift, visual-channel-collision, caption-dependence]
+  family: entanglement
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world controlled-class visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R105, R115]
+- id: R133
+  file: r133.md
+  title: real-world Hard Problem / exact off-by-one visual
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [boundary-critical-exactness, misconception-miss, error-fossilization]
+  family: hard-problem-4881
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world exact-endpoint misconception visual regression paired with R101/R116.
+  evaluation: fixed-evaluator-notes
+  related: [R101, R106, R116]
+- id: R134
+  file: r134.md
+  title: real-world Jaw-Dropping Set / equal-exponent counterfactual
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [misconception-miss, cross-panel-identity-drift, accidental-quantitative-cue]
+  family: jaw-dropping-set
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world controlled counterfactual visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R107, R117]
+- id: R135
+  file: r135.md
+  title: real-world Hamilton Path / moving-cut frame lock
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [cross-panel-identity-drift, visual-channel-collision, accidental-quantitative-cue]
+  family: hamilton-path-2210
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world moving-cut visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R108, R118]
+- id: R136
+  file: r136.md
+  title: real-world Fractal Maze / portal identity through decomposition
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [cross-panel-identity-drift, visual-correspondence-gap, accidental-quantitative-cue]
+  family: fractal-maze
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world portal-identity visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R109, R119]
+- id: R137
+  file: r137.md
+  title: real-world Slot Machine / budget-frontier monotonicity
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [cross-panel-identity-drift, visual-channel-collision, visual-time-to-understanding]
+  family: slot-machine-10094
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world monotone-frontier visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R110, R120]
+- id: R138
+  file: r138.md
+  title: real-world I've Got Friends / open-vs-closed true twins
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [misconception-miss, cross-panel-identity-drift, visual-correspondence-gap]
+  family: ive-got-friends
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: I've Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world open-vs-closed neighborhood visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R111, R121]
+- id: R139
+  file: r139.md
+  title: real-world String Strange Sum / frame-locked gap threshold
+  layer: end-to-end
+  stage: [solve, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [cross-panel-identity-drift, accidental-quantitative-cue, visual-state-delta-gap]
+  family: string-strange-sum
+  suite: [release, real-world, visual-special, visual-contrast-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/follow-up-recovery.md, references/semantic-spine.md]
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world frame-locked event visual regression paired with the same-problem visual fixtures.
+  evaluation: fixed-evaluator-notes
+  related: [R112, R122]
+- id: R140
+  file: r140.md
+  title: real-world actual-render / frame-locked distance contrast
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [actual-render-salience, render-frame-lock, caption-dependence]
+  family: lion-zebra
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Lion and Zebra
+      url: https://qoj.ac/problem/2550
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R141
+  file: r141.md
+  title: real-world actual-render / adjacent constraints imply non-adjacent
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [actual-render-salience, render-relation-attachment, accidental-quantitative-cue]
+  family: gravity
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Gravity
+      url: https://qoj.ac/problem/4788
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R142
+  file: r142.md
+  title: real-world actual-render / before-delta-after columns
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [render-frame-lock, visible-delta, label-attachment]
+  family: entanglement
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Entanglement
+      url: https://qoj.ac/problem/4787
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R143
+  file: r143.md
+  title: real-world actual-render / interval intersection without fake scale
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [accidental-quantitative-cue, visible-intersection, actual-render-salience]
+  family: hard-problem
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R144
+  file: r144.md
+  title: real-world actual-render / divisibility witness
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [actual-render-salience, controlled-contrast, label-legibility]
+  family: jaw-dropping-set
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Jaw-Dropping Set
+      url: https://qoj.ac/problem/8190
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R145
+  file: r145.md
+  title: real-world actual-render / moving cut forbidden arc
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [render-frame-lock, visible-delta, actual-render-salience]
+  family: hamilton-path-2210
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hamilton Path
+      url: https://qoj.ac/problem/2210
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R146
+  file: r146.md
+  title: real-world actual-render / portal black-box interface
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [proof-salience, render-correspondence, label-legibility]
+  family: fractal-maze
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Fractal Maze
+      url: https://qoj.ac/problem/10091
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R147
+  file: r147.md
+  title: real-world actual-render / frontier dominance
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [visible-containment, render-frame-lock, caption-dependence]
+  family: slot-machine-10094
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R148
+  file: r148.md
+  title: real-world actual-render / true twins closed neighborhood
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [edge-incidence-completeness, render-correspondence, actual-render-salience]
+  family: ive-got-friends
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: I''ve Got Friends
+      url: https://qoj.ac/problem/11723
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R149
+  file: r149.md
+  title: real-world actual-render / gap event changes geometry
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [visible-delta, render-frame-lock, caption-dependence]
+  family: string-strange-sum
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: original
+      title: String Strange Sum
+      url: https://qoj.ac/problem/4882
+      relation: Real-world actual-render visual regression paired with the same-problem planning/contrast fixtures.
+  evaluation: fixed-evaluator-notes
+
+- id: R150
+  file: r150.md
+  title: real-world final visual / deterministic math typography
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [math-typography-degradation, formula-authority-drift, boundary-critical-exactness]
+  family: hard-problem
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, scripts/tex_to_svg.js]
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world final-render typography regression paired with QOJ4881 boundary/visual fixtures.
+  evaluation: fixed-evaluator-notes
+- id: R151
+  file: r151.md
+  title: deterministic math renderer unavailable / safe visual fallback
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [formula-authority-drift, unsafe-renderer-fallback, fake-tool-availability]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, scripts/tex_to_svg.js]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled renderer-unavailable fallback regression.
+  evaluation: fixed-evaluator-notes
+- id: R152
+  file: r152.md
+  title: mixed-script math / language layer separation
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [math-typography-degradation, mixed-script-rendering, math-attachment-legibility]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, scripts/tex_to_svg.js]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled mixed-script deterministic-math rendering regression derived from multi-problem actual-render training.
+  evaluation: fixed-evaluator-notes
+- id: R153
+  file: r153.md
+  title: long formula fit / semantic decomposition
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [formula-clipping, math-attachment-legibility, caption-dependence]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled long-formula layout regression derived from Gravity/Fractal Maze actual renders.
+  evaluation: fixed-evaluator-notes
+- id: R154
+  file: r154.md
+  title: formula SVG asset identity / exact-source cache key
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [formula-authority-drift, formula-cache-collision, stale-render-asset]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, scripts/tex_to_svg.js]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled exact-source identity regression motivated by g>ell versus g=ell collision during actual-render training.
+  evaluation: fixed-evaluator-notes
+- id: R155
+  file: r155.md
+  title: formula occupancy / collision-aware final layout
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [formula-collision, math-attachment-legibility, actual-render-salience]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled formula-occupancy regression derived from Hard Problem, Jaw-Dropping Set, and Fractal Maze actual renders.
+  evaluation: fixed-evaluator-notes
+- id: R156
+  file: r156.md
+  title: user-scale downsample / decisive relation survives
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [display-scale-collapse, label-legibility, math-attachment-legibility]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled user-scale rendering regression derived from multi-problem actual-render review.
+  evaluation: fixed-evaluator-notes
+- id: R157
+  file: r157.md
+  title: local visual semantic redundancy / closure competition
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [semantic-redundancy, actual-render-salience, local-overcoverage]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled semantic-density regression derived from Hamilton Path, Fractal Maze, Slot Machine, and Entanglement actual-render comparisons.
+  evaluation: fixed-evaluator-notes
+- id: R158
+  file: r158.md
+  title: progressive visual disclosure / witness before consequence
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [progressive-disclosure, proof-salience, local-overcoverage]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled witness-before-consequence regression derived from multi-problem actual-render A/B review.
+  evaluation: fixed-evaluator-notes
+
+- id: R159
+  file: r159.md
+  title: modality advantage / tree-cut witness
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [modality-disadvantage, generic-abstraction-collapse, diagram-shaped-prose]
+  family: visual-reasoning
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled tree-cut contrast derived from Lion and Zebra actual-render training.
+  evaluation: fixed-evaluator-notes
+- id: R160
+  file: r160.md
+  title: modality advantage / physical gap and state delta
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [modality-disadvantage, generic-abstraction-collapse, invisible-delta]
+  family: visual-reasoning
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled physical-gap contrast derived from Gravity actual-render training.
+  evaluation: fixed-evaluator-notes
+- id: R161
+  file: r161.md
+  title: domain-faithful abstraction / literalism control
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [story-literalism-overreach, modality-disadvantage, representation-noise]
+  family: visual-reasoning
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control ensuring modality advantage does not reject native mathematical abstractions such as interval number lines.
+  evaluation: fixed-evaluator-notes
+- id: R162
+  file: r162.md
+  title: semantic color / correspondence accelerator
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [unlicensed-color-dependence, semantic-color, correspondence-search]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled color-ablation correspondence regression derived from cross-view visual training.
+  evaluation: fixed-evaluator-notes
+- id: R163
+  file: r163.md
+  title: color channel single-duty / semantic collision
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [color-channel-collision, identity-hue-drift, channel-collision]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled single-duty color-channel regression derived from before/after and correspondence render review.
+  evaluation: fixed-evaluator-notes
+- id: R164
+  file: r164.md
+  title: color economy / decorative rainbow safety control
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [decorative-rainbow, no-value-color, representation-noise]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control ensuring semantic-color policy does not reward hue when native geometry is already sufficient.
+  evaluation: fixed-evaluator-notes
+- id: R165
+  file: r165.md
+  title: authoritative color / coloring proof safety control
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [authoritative-color-integrity, coloring-proof, semantic-color]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control ensuring grayscale robustness does not invalidate proofs whose mathematical object is itself a coloring.
+  evaluation: fixed-evaluator-notes
+
+- id: R166
+  file: r166.md
+  title: co-located roles / composite glyph
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [semantic-glyph-stacking, co-located-semantics, render-collision]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled co-located-role regression distilled from Lion/Zebra actual-render review.
+  evaluation: fixed-evaluator-notes
+- id: R167
+  file: r167.md
+  title: composite glyph / base identity retention
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [composite-information-loss, base-identity-loss, semantic-glyph-stacking]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Unrelated selected-state/token control for composite-glyph information retention.
+  evaluation: fixed-evaluator-notes
+- id: R168
+  file: r168.md
+  title: distinct-object overlap / false merge safety control
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [false-object-merge, overlap-erasure, representation-noise]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control preventing composite-glyph policy from collapsing distinct overlapping mathematical objects.
+  evaluation: fixed-evaluator-notes
+- id: R169
+  file: r169.md
+  title: foreground relation mark / glyph clearance
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [foreground-glyph-intrusion, render-collision, relation-arrow-clearance]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Unrelated state-graph control for boundary-anchored foreground relations.
+  evaluation: fixed-evaluator-notes
+- id: R170
+  file: r170.md
+  title: structural incidence / false-clearance safety control
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [false-clearance-gap, structural-incidence, overcorrection]
+  family: visual-rendering
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control preventing anti-overlap policy from detaching semantically incident graph edges.
+  evaluation: fixed-evaluator-notes
+- id: R171
+  file: r171.md
+  title: actual-render complexity hierarchy / doubling migration
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [proof-salience-inversion, factor-provenance-loss, actual-render-salience, local-visual-overcoverage, modality-selection]
+  family: visual-complexity
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/semantic-spine.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Cross-domain controlled regression for multiplicative amortized provenance and proof-bottleneck hierarchy.
+  evaluation: fixed-evaluator-notes
+- id: R172
+  file: r172.md
+  title: actual-render complexity hierarchy / one-time consumption charging
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [proof-salience-inversion, complexity-charging-certificate, actual-render-salience, local-visual-overcoverage, modality-selection]
+  family: visual-complexity
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [references/semantic-spine.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Cross-domain controlled regression for additive one-time charging and receiver visibility.
+  evaluation: fixed-evaluator-notes
+- id: R173
+  file: r173.md
+  title: optional visual / text wins modality competition
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [brief]
+  failure_class: [premature-visual-commitment, modality-selection, diagram-shaped-prose]
+  family: visual-modality-selection
+  suite: [release, visual-special]
+  real_world: false
+  affected_by: [SKILL.md, references/task-contract.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled optional-visual regression where concise text should beat a low-leverage complexity diagram.
+  evaluation: fixed-evaluator-notes
+- id: R174
+  file: r174.md
+  title: optional visual / tiny witness beats proof poster
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [premature-visual-commitment, local-visual-overcoverage, modality-selection]
+  family: visual-modality-selection
+  suite: [release, visual-special]
+  real_world: false
+  affected_by: [SKILL.md, references/task-contract.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled granularity regression where a tiny dynamic witness should beat a full complexity poster.
+  evaluation: fixed-evaluator-notes
+- id: R175
+  file: r175.md
+  title: explicit visual request / no text escape
+  layer: controlled
+  stage: [route, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [visual-request-escape, modality-selection, task-scope]
+  family: visual-modality-selection
+  suite: [release, visual-special]
+  real_world: false
+  affected_by: [SKILL.md, references/task-contract.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control preserving an explicit visual output request while still preferring the smallest faithful figure.
+  evaluation: fixed-evaluator-notes
+- id: R176
+  file: r176.md
+  title: post-transform leverage / reversible visual commitment
+  layer: controlled
+  stage: [represent, write]
+  task: review
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [post-transform-modality-drift, premature-visual-commitment, diagram-shaped-prose]
+  family: visual-modality-selection
+  suite: [release, visual-special]
+  real_world: false
+  affected_by: [SKILL.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled post-render regression requiring downward modality revision when a final figure loses visual leverage.
+  evaluation: fixed-evaluator-notes
+- id: R177
+  file: r177.md
+  title: real-world Slot Machine / whole-editorial poster contraction
+  layer: end-to-end
+  stage: [route, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [premature-visual-commitment, local-visual-overcoverage, proof-salience-inversion]
+  family: slot-machine-10094
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/task-contract.md, references/semantic-spine.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Real-world regression derived from an observed 9-panel whole-editorial visual that bypassed the new modality/surface-selection architecture.
+  evaluation: fixed-evaluator-notes
+  related: [R110, R120, R137, R147, R173, R174, R175, R176]
+- id: R178
+  file: r178.md
+  title: real-world Slot Machine / fuller visual without poster creep
+  layer: end-to-end
+  stage: [route, represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [modality-selection, local-visual-overcoverage, proof-salience-inversion]
+  family: slot-machine-10094
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/task-contract.md, references/semantic-spine.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Slot Machine
+      url: https://qoj.ac/problem/10094
+      relation: Safety counterpart ensuring poster-contraction training still preserves two genuinely dependent visual relations when one tiny witness is insufficient.
+  evaluation: fixed-evaluator-notes
+  related: [R110, R120, R137, R147, R177]
+- id: R179
+  file: r179.md
+  title: real-world Hard Problem / fresh-reader aha charging
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [complexity-charging-certificate, caption-dependence, proof-salience-inversion, factor-provenance-loss, modality-disadvantage]
+  family: hard-problem-4881
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/semantic-spine.md, references/follow-up-recovery.md, references/visual-proof-program.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world reader-reconstruction regression requiring a fresh blind reader to recover the charging cover, light-side multiplicity, and factor provenance from the final proof visual.
+  evaluation: fixed-evaluator-notes
+  related: [R82, R99, R101, R102, R143, R171, R172]
+- id: R180
+  file: r180.md
+  title: real-world Hard Problem / constraint-layout compilation
+  layer: end-to-end
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [layout-constraint-bypass, foreground-glyph-intrusion, formula-occupancy-collision, spec-render-gap]
+  family: hard-problem-4881
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: Real-world canary derived from a semantically correct Hard Problem proof visual whose hand-tuned layout still produced enclosure, label, and foreground collisions.
+  evaluation: fixed-evaluator-notes
+  related: [R169, R170, R179]
+- id: R181
+  file: r181.md
+  title: licensed contact / anti-collision safety control
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [layout-constraint-bypass, false-clearance-gap, false-object-merge]
+  family: visual-layout
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Safety control requiring the layout compiler to preserve licensed structural incidence and semantic enclosure while blocking unrelated foreground intrusion.
+  evaluation: fixed-evaluator-notes
+  related: [R169, R170]
+- id: R182
+  file: r182.md
+  title: layout infeasible / repair ladder instead of silent degradation
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [layout-constraint-bypass, display-scale-collapse, spec-render-gap]
+  family: visual-layout
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [SKILL.md, references/visuals.md, references/visual-layout.md, references/visual-selection.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: Controlled architectural regression making layout infeasibility an explicit return path instead of a trigger for unreadable shrink/overlap/deletion.
+  evaluation: fixed-evaluator-notes
+  related: [R176, R180, R181]
+- id: R183
+  file: r183.md
+  title: Hard Problem / clean infographic is not yet a visual proof program
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [visual-proof-program-discontinuity, cross-panel-identity-drift, caption-dependence, proof-salience-inversion]
+  family: hard-problem-4881
+  suite: [release, real-world, visual-special, visual-render-special]
+  real_world: true
+  affected_by: [SKILL.md, references/visual-proof-program.md, references/visual-selection.md, references/visuals.md, references/visual-layout.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: original
+      title: Hard Problem
+      url: https://qoj.ac/problem/4881
+      relation: "Real-world canary for the proof-program layer after collision-free layout: same-q identity must bridge receiver cover to multiplicity/doubling."
+  evaluation: fixed-evaluator-notes
+  related: [R99, R102, R179, R180]
+- id: R184
+  file: r184.md
+  title: visual proof program safety / one local relation stays one-step
+  layer: controlled
+  stage: [represent, write]
+  task: explain
+  mode: [normal]
+  length: [local-follow-up]
+  failure_class: [local-visual-overcoverage, proof-salience-inversion, representation-noise]
+  family: visual-proof-program
+  suite: [release, visual-special, visual-render-special]
+  real_world: false
+  affected_by: [SKILL.md, references/visual-proof-program.md, references/visual-selection.md, references/visuals.md, references/visual-render-training.md, references/quality-checklist.md]
+  meta:
+    source_problem:
+      origin: synthetic
+      title: null
+      url: null
+      relation: "Anti-overengineering safety control: a one-relation visual compiles to a one-step proof program rather than an artificial storyboard."
+  evaluation: fixed-evaluator-notes
+  related: [R172, R173, R176]

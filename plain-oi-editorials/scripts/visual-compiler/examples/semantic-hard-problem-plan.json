@@ -1,0 +1,91 @@
+{
+  "version": "0.2",
+  "meta": {"title": "Hard Problem complexity · single-world semantic plan"},
+  "canvas": {"width": 1200, "height": 800, "padding": 56},
+  "style": {
+    "theme": "paper_light",
+    "semantic_colors": {
+      "main_structure": {"hue":"navy","strength":"strong"},
+      "receiver": {"hue":"green","strength":"strong"},
+      "focus": {"hue":"violet","strength":"strong"},
+      "scope": {"inherit_from":"focus","strength":"strong"},
+      "mapping": {"hue":"orange","strength":"strong"}
+    }
+  },
+  "model": {
+    "non_semantic_channels": ["euclidean_distance", "edge_length", "area"],
+    "structures": [
+      {
+        "id":"T","kind":"graph","root":"u3",
+        "completeness":{"elements":"schematic","labels":"partial"},
+        "authority":{"topology":"exact","membership":"exact","metric":"schematic","shape":"schematic"},
+        "nodes":[
+          {"id":"u3","label":"u₃"},{"id":"u2","label":"u₂"},{"id":"u1","label":"u₁"},{"id":"u0","label":"u₀"},
+          {"id":"r3","label":""},{"id":"r2","label":""},{"id":"r1","label":""},{"id":"r0","label":""},
+          {"id":"a3","label":""},{"id":"a2","label":""},{"id":"a1","label":""},{"id":"a0","label":""},
+          {"id":"q","label":"q","focus":true}
+        ],
+        "edges":[
+          {"id":"e32","from":"u3","to":"u2"},{"id":"e21","from":"u2","to":"u1"},{"id":"e10","from":"u1","to":"u0"},
+          {"id":"e3r","from":"u3","to":"r3"},{"id":"e2r","from":"u2","to":"r2"},{"id":"e1r","from":"u1","to":"r1"},{"id":"e0r","from":"u0","to":"r0"},
+          {"id":"e3a","from":"r3","to":"a3"},{"id":"e2a","from":"r2","to":"a2"},{"id":"e1a","from":"r1","to":"a1"},{"id":"e0a","from":"r0","to":"a0"},
+          {"id":"erq","from":"r2","to":"q"}
+        ]
+      }
+    ],
+    "refs":[
+      {"id":"R3","kind":"subtree_ref","of":"T","root":"r3","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"R2","kind":"subtree_ref","of":"T","root":"r2","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"R1","kind":"subtree_ref","of":"T","root":"r1","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"R0","kind":"subtree_ref","of":"T","root":"r0","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"S0","kind":"subtree_ref","of":"T","root":"u0","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"S1","kind":"subtree_ref","of":"T","root":"u1","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"S2","kind":"subtree_ref","of":"T","root":"u2","authority":{"membership":"exact","shape":"schematic"}},
+      {"id":"S3","kind":"subtree_ref","of":"T","root":"u3","authority":{"membership":"exact","shape":"schematic"}}
+    ],
+    "relations":[
+      {"id":"contains-q","kind":"containment","roles":{"container":"R2","contained":{"ref":"T::q"}},"authority":{"membership":"exact"}},
+      {"id":"same-q-growth","kind":"nested_growth","roles":{"sequence":["S0","S1","S2","S3"],"anchor":{"ref":"T::q"}}}
+    ],
+    "states":[{"id":"charge0"},{"id":"charge1"},{"id":"charge2"},{"id":"charge3"}],
+    "transitions":[
+      {"id":"q01","kind":"repeat-charge","from_state":"charge0","to_state":"charge1","identity":{"kind":"same","sources":["T::q"],"targets":["T::q"]}},
+      {"id":"q12","kind":"repeat-charge","from_state":"charge1","to_state":"charge2","identity":{"kind":"same","sources":["T::q"],"targets":["T::q"]}}
+    ]
+  },
+  "program": {
+    "frames":[{"id":"tree-frame","rect":{"x":90,"y":100,"w":820,"h":610}}],
+    "layouts":[{"structure":"T","adapter":"rooted_tree","frame":"tree-frame","root":"u3"}],
+    "constraints":[
+      {"id":"keep-q","kind":"anchor","roles":{"object":{"ref":"T::q"}},"severity":"semantic-hard","source":"proof","priority":95},
+      {"id":"keep-spine","kind":"keep_together","roles":{"objects":[{"ref":"T::u3"},{"ref":"T::u2"},{"ref":"T::u1"},{"ref":"T::u0"}]},"severity":"presentation-hard","source":"grammar"}
+    ],
+    "encodings":[
+      {"id":"show-R2","kind":"selection","target":"R2","intent":"grouping","channel":"enclose","presentation":{"family":"auto","semantic_role":"receiver"}},
+      {"id":"focus-q","kind":"selection","target":"T::q","intent":"focus","channel":"focus","presentation":{"family":"auto"}},
+      {"id":"scope-0","kind":"selection","target":"S0","intent":"measure-growth","channel":"enclose","presentation":{"family":"auto","semantic_role":"scope","avoid":["rounded_rect"]}},
+      {"id":"scope-1","kind":"selection","target":"S1","intent":"measure-growth","channel":"enclose","presentation":{"family":"auto","semantic_role":"scope","avoid":["rounded_rect"]}},
+      {"id":"scope-2","kind":"selection","target":"S2","intent":"measure-growth","channel":"enclose","presentation":{"family":"auto","semantic_role":"scope","avoid":["rounded_rect"]}}
+    ],
+    "composition": {
+      "world_policy":"single_shared_world","primary_frame":"tree-frame","panel_split":"forbidden",
+      "representation_continuity":"preserve","identity_continuity":"preserve","abstraction_continuity":"preserve",
+      "dominant_relation":"same-q-growth"
+    },
+    "lod":{"must_preserve":["T::q","T::u3","T::u2","T::u1","T::u0"],"context_budget":80},
+    "budget":{"max_visible_instances":180},
+    "flow":[
+      {"id":"f0","proof_edge":"choose one real receiver subtree","encodings":["show-R2"],"bridge_to_next":"R2"},
+      {"id":"f1","proof_edge":"receiver contains the persistent q","encodings":["focus-q"],"bridge_to_next":"T::q"},
+      {"id":"f2","proof_edge":"the same q survives while its containing scope grows","encodings":["scope-0","scope-1","scope-2"],"bridge_to_next":"T::q"}
+    ]
+  },
+  "animation": {
+    "timeline":[
+      {"op":"reveal","target":"tree"},
+      {"op":"follow_identity","target":"T::q"},
+      {"op":"expand_scope","from":"encoding:scope-0","to":"encoding:scope-1","keepGhost":true},
+      {"op":"expand_scope","from":"encoding:scope-1","to":"encoding:scope-2","keepGhost":true}
+    ]
+  }
+}

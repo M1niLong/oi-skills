@@ -1,0 +1,2146 @@
+{
+  "version": "2.0",
+  "meta": {
+    "title": {
+      "kind": "rich_text",
+      "runs": [
+        {
+          "kind": "text",
+          "text": "Hard Problem"
+        }
+      ]
+    },
+    "subtitle": {
+      "kind": "rich_text",
+      "runs": [
+        {
+          "kind": "text",
+          "text": "时间复杂度"
+        }
+      ]
+    }
+  },
+  "canvas": {
+    "width": 1400,
+    "height": 1220,
+    "background": "#f8fafc"
+  },
+  "blocks": [
+    {
+      "id": "receiver-growth",
+      "kind": "spine_receivers",
+      "zone": "hero",
+      "heading": "同一个 q：receiver 子树在真实树中逐层扩张",
+      "subheading": "沿同一 q 的祖先链观察；每次新的 charge 都必须进入更大的 receiver 子树",
+      "spine": [
+        {
+          "id": "u3",
+          "label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "u_3",
+                "mode": "node"
+              }
+            ]
+          }
+        },
+        {
+          "id": "u2",
+          "label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "u_2",
+                "mode": "node"
+              }
+            ]
+          }
+        },
+        {
+          "id": "u1",
+          "label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "u_1",
+                "mode": "node"
+              }
+            ]
+          }
+        },
+        {
+          "id": "u0",
+          "label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "u_0",
+                "mode": "node"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q",
+          "label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "q",
+                "mode": "node"
+              }
+            ]
+          },
+          "focus": true
+        }
+      ],
+      "receivers": [
+        {
+          "id": "R3",
+          "attach": "u3",
+          "size_label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "\\ge 8s",
+                "mode": "chip"
+              }
+            ]
+          },
+          "root": "a",
+          "level_gap": 60,
+          "sibling_gap": 12,
+          "nodes": [
+            {
+              "id": "a"
+            },
+            {
+              "id": "b"
+            },
+            {
+              "id": "c"
+            },
+            {
+              "id": "d"
+            },
+            {
+              "id": "e"
+            },
+            {
+              "id": "f"
+            },
+            {
+              "id": "g"
+            },
+            {
+              "id": "h"
+            },
+            {
+              "id": "i"
+            },
+            {
+              "id": "j"
+            },
+            {
+              "id": "k"
+            },
+            {
+              "id": "l"
+            },
+            {
+              "id": "m"
+            },
+            {
+              "id": "n"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "b"
+            },
+            {
+              "from": "a",
+              "to": "c"
+            },
+            {
+              "from": "b",
+              "to": "d"
+            },
+            {
+              "from": "b",
+              "to": "e"
+            },
+            {
+              "from": "d",
+              "to": "h"
+            },
+            {
+              "from": "d",
+              "to": "i"
+            },
+            {
+              "from": "e",
+              "to": "j"
+            },
+            {
+              "from": "c",
+              "to": "f"
+            },
+            {
+              "from": "c",
+              "to": "g"
+            },
+            {
+              "from": "f",
+              "to": "k"
+            },
+            {
+              "from": "f",
+              "to": "l"
+            },
+            {
+              "from": "g",
+              "to": "m"
+            },
+            {
+              "from": "m",
+              "to": "n"
+            }
+          ],
+          "range": {
+            "family": "open_envelope",
+            "padding": 12,
+            "gap_length": 18,
+            "corner_radius": 18,
+            "stroke_width": 1.45,
+            "fill": "#9fd8c5",
+            "fill_opacity": 0.014,
+            "label": {
+              "placement": "outside",
+              "side": "right",
+              "leader": "elbow",
+              "offset": 14,
+              "leader_width": 1.15
+            },
+            "selection": {
+              "kind": "subtree",
+              "root": "u3"
+            },
+            "stroke_opacity": 0.46,
+            "dash": "5 7",
+            "depiction": {
+              "family": "region",
+              "role": "nested-proof-scope"
+            },
+            "max_area_gain_ratio": 2.5,
+            "closing_radius": 32,
+            "max_closing_radius": 36
+          }
+        },
+        {
+          "id": "R2",
+          "attach": "u2",
+          "size_label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "\\ge 4s",
+                "mode": "chip"
+              }
+            ]
+          },
+          "root": "a",
+          "level_gap": 60,
+          "sibling_gap": 12,
+          "nodes": [
+            {
+              "id": "a"
+            },
+            {
+              "id": "b"
+            },
+            {
+              "id": "c"
+            },
+            {
+              "id": "d"
+            },
+            {
+              "id": "e"
+            },
+            {
+              "id": "f"
+            },
+            {
+              "id": "g"
+            },
+            {
+              "id": "h"
+            },
+            {
+              "id": "i"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "b"
+            },
+            {
+              "from": "a",
+              "to": "c"
+            },
+            {
+              "from": "b",
+              "to": "d"
+            },
+            {
+              "from": "b",
+              "to": "e"
+            },
+            {
+              "from": "d",
+              "to": "g"
+            },
+            {
+              "from": "c",
+              "to": "f"
+            },
+            {
+              "from": "f",
+              "to": "h"
+            },
+            {
+              "from": "f",
+              "to": "i"
+            }
+          ],
+          "range": {
+            "family": "open_envelope",
+            "padding": 10,
+            "gap_length": 18,
+            "corner_radius": 18,
+            "stroke_width": 1.45,
+            "fill": "#9fd8c5",
+            "fill_opacity": 0.018,
+            "label": {
+              "placement": "outside",
+              "side": "right",
+              "leader": "straight",
+              "offset": 12,
+              "leader_width": 1.1
+            },
+            "selection": {
+              "kind": "subtree",
+              "root": "u2"
+            },
+            "stroke_opacity": 0.54,
+            "dash": "5 7",
+            "depiction": {
+              "family": "region",
+              "role": "nested-proof-scope"
+            },
+            "max_area_gain_ratio": 2.5,
+            "closing_radius": 32,
+            "max_closing_radius": 36
+          }
+        },
+        {
+          "id": "R1",
+          "attach": "u1",
+          "size_label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "\\ge 2s",
+                "mode": "chip"
+              }
+            ]
+          },
+          "root": "a",
+          "level_gap": 60,
+          "sibling_gap": 12,
+          "nodes": [
+            {
+              "id": "a"
+            },
+            {
+              "id": "b"
+            },
+            {
+              "id": "c"
+            },
+            {
+              "id": "d"
+            },
+            {
+              "id": "e"
+            },
+            {
+              "id": "f"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "b"
+            },
+            {
+              "from": "a",
+              "to": "c"
+            },
+            {
+              "from": "b",
+              "to": "d"
+            },
+            {
+              "from": "c",
+              "to": "e"
+            },
+            {
+              "from": "c",
+              "to": "f"
+            }
+          ],
+          "range": {
+            "family": "open_envelope",
+            "padding": 10,
+            "gap_length": 18,
+            "corner_radius": 18,
+            "stroke_width": 1.45,
+            "fill": "#9fd8c5",
+            "fill_opacity": 0.022,
+            "label": {
+              "placement": "outside",
+              "side": "right",
+              "leader": "straight",
+              "offset": 10,
+              "leader_width": 1.1
+            },
+            "selection": {
+              "kind": "subtree",
+              "root": "u1"
+            },
+            "stroke_opacity": 0.62,
+            "dash": "5 7",
+            "depiction": {
+              "family": "region",
+              "role": "nested-proof-scope"
+            },
+            "max_area_gain_ratio": 2.5,
+            "closing_radius": 32,
+            "max_closing_radius": 36
+          }
+        },
+        {
+          "id": "R0",
+          "attach": "u0",
+          "size_label": {
+            "kind": "rich_text",
+            "runs": [
+              {
+                "kind": "math",
+                "tex": "\\ge s",
+                "mode": "chip"
+              }
+            ]
+          },
+          "root": "a",
+          "level_gap": 60,
+          "sibling_gap": 12,
+          "nodes": [
+            {
+              "id": "a"
+            },
+            {
+              "id": "b"
+            },
+            {
+              "id": "c"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "b"
+            },
+            {
+              "from": "a",
+              "to": "c"
+            }
+          ],
+          "range": {
+            "family": "open_envelope",
+            "padding": 9,
+            "gap_length": 18,
+            "corner_radius": 18,
+            "stroke_width": 1.45,
+            "fill": "#9fd8c5",
+            "fill_opacity": 0.028,
+            "label": {
+              "placement": "outside",
+              "side": "right",
+              "leader": "straight",
+              "offset": 10,
+              "leader_width": 1.1
+            },
+            "selection": {
+              "kind": "subtree",
+              "root": "u0"
+            },
+            "stroke_opacity": 0.72,
+            "dash": "5 7",
+            "depiction": {
+              "family": "region",
+              "role": "nested-proof-scope"
+            },
+            "max_area_gain_ratio": 2.5,
+            "closing_radius": 32,
+            "max_closing_radius": 36
+          }
+        }
+      ],
+      "caption_top": {
+        "kind": "rich_text",
+        "runs": [
+          {
+            "kind": "text",
+            "text": "同一 "
+          },
+          {
+            "kind": "math",
+            "tex": "q",
+            "mode": "inline"
+          },
+          {
+            "kind": "text",
+            "text": " · 每次 charge 进入更大的 receiver"
+          }
+        ]
+      },
+      "caption_bottom": {
+        "kind": "rich_text",
+        "runs": [
+          {
+            "kind": "text",
+            "text": "同组 receiver → 2b 只看规模"
+          }
+        ]
+      },
+      "nested_scope": {
+        "min_gap": 5,
+        "max_padding": 14,
+        "normalize_padding": true,
+        "shared_boundary_distance": 16,
+        "delta_influence_distance": 30,
+        "spine_aware": true,
+        "rail_offset": 31,
+        "rail_margin": 8,
+        "rail_max_offset": 54,
+        "rail_influence_distance": 82,
+        "fill_composite": "layered-alpha",
+        "layer_fill_opacity": 0.06,
+        "fill_blend_mode": "normal",
+        "callout_layout": "semantic-global",
+        "callout_clearance": 6,
+        "callout_grid_step": 24,
+        "callout_min_leader_length": 34
+      },
+      "graph_constraints": {
+        "preferred_side": "right",
+        "branch_direction": "right",
+        "preserve_order": true,
+        "subtree_footprint": "continuous",
+        "sibling_order": [
+          "R0",
+          "R1",
+          "R2",
+          "R3"
+        ]
+      },
+      "step": "2a"
+    },
+    {
+      "id": "position-axis",
+      "kind": "ordered_axis",
+      "zone": "feature",
+      "step": 1,
+      "heading": "固定 x：charge 源点的位置 / 值双通道",
+      "context_note": {
+        "kind": "rich_text",
+        "runs": [
+          {
+            "kind": "text",
+            "text": "轴上是位置 "
+          },
+          {
+            "kind": "math",
+            "tex": "p_i",
+            "mode": "inline"
+          },
+          {
+            "kind": "text",
+            "text": "；上方是对应值 "
+          },
+          {
+            "kind": "math",
+            "tex": "a_{p_i}",
+            "mode": "inline"
+          },
+          {
+            "kind": "text",
+            "text": "。选定 "
+          },
+          {
+            "kind": "math",
+            "tex": "p_j",
+            "mode": "inline"
+          },
+          {
+            "kind": "text",
+            "text": " 定义 "
+          },
+          {
+            "kind": "math",
+            "tex": "A,B,C",
+            "mode": "inline"
+          },
+          {
+            "kind": "text",
+            "text": "。"
+          }
+        ]
+      },
+      "layout": {
+        "height": 350,
+        "axis_top": 96
+      },
+      "axis": {
+        "id": "hard-position-axis",
+        "orientation": "horizontal",
+        "domain_kind": "index",
+        "style": {
+          "lane_step": 32
+        },
+        "items": [
+          {
+            "id": "gap-left",
+            "label": "⋯",
+            "kind": "gap",
+            "position": 0.03
+          },
+          {
+            "id": "lstar",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "l^*",
+                  "mode": "label"
+                }
+              ]
+            },
+            "role": "boundary",
+            "node_type": "boundary",
+            "position": 0.1
+          },
+          {
+            "id": "p1",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "p_1",
+                  "mode": "label"
+                }
+              ]
+            },
+            "role": "charge-source",
+            "node_type": "counted",
+            "position": 0.22,
+            "lane": "axis",
+            "value_rank": 0.88,
+            "project_to_axis": true,
+            "height": 0,
+            "axis_label": true,
+            "value_label": "a_{p_1}"
+          },
+          {
+            "id": "p2",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "p_2",
+                  "mode": "label"
+                }
+              ]
+            },
+            "role": "charge-source",
+            "node_type": "counted",
+            "position": 0.32,
+            "lane": "axis",
+            "height": 0,
+            "value_rank": 0.69,
+            "project_to_axis": true,
+            "axis_label": true,
+            "value_label": "a_{p_2}"
+          },
+          {
+            "id": "pt",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "p_t",
+                  "mode": "label"
+                }
+              ]
+            },
+            "role": "charge-source",
+            "node_type": "counted",
+            "position": 0.57,
+            "lane": "axis",
+            "height": 0,
+            "value_rank": 0.2,
+            "project_to_axis": true,
+            "axis_label": true,
+            "value_label": "a_{p_t}"
+          },
+          {
+            "id": "pj",
+            "label": {
+              "kind": "math",
+              "tex": "p_j",
+              "mode": "label"
+            },
+            "role": "pivot",
+            "node_type": "focus",
+            "position": 0.47,
+            "value_rank": 0.45,
+            "project_to_axis": true,
+            "value_label": "a_{p_j}",
+            "axis_label": true
+          },
+          {
+            "id": "x",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "x",
+                  "mode": "label"
+                }
+              ]
+            },
+            "role": "charge-target",
+            "node_type": "target",
+            "position": 0.7
+          },
+          {
+            "id": "rstar",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "r^*",
+                  "mode": "label"
+                }
+              ]
+            },
+            "role": "boundary",
+            "node_type": "boundary",
+            "position": 0.91
+          },
+          {
+            "id": "gap-right",
+            "label": "⋯",
+            "kind": "gap",
+            "position": 0.97
+          }
+        ],
+        "selections": [
+          {
+            "id": "A",
+            "kind": "axis_interval",
+            "from": "lstar",
+            "to": "pj",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "A",
+                  "mode": "chip"
+                }
+              ]
+            },
+            "endpoint": {
+              "left": "open",
+              "right": "closed"
+            },
+            "depiction": {
+              "family": "span_band",
+              "boundary": "span-with-outline",
+              "lane": "below-1",
+              "height": 24
+            },
+            "style": {
+              "fill": "#dceafe",
+              "stroke": "#426b96",
+              "opacity": 0.34
+            },
+            "layout_id": "intervals"
+          },
+          {
+            "id": "B",
+            "kind": "axis_interval",
+            "from": "pj",
+            "to": "x",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "B",
+                  "mode": "chip"
+                }
+              ]
+            },
+            "endpoint": {
+              "left": "closed",
+              "right": "closed"
+            },
+            "depiction": {
+              "family": "span_band",
+              "boundary": "span-with-outline",
+              "lane": "below-1",
+              "height": 24
+            },
+            "style": {
+              "fill": "#ffe9bb",
+              "stroke": "#a66300",
+              "opacity": 0.38
+            },
+            "layout_id": "intervals"
+          },
+          {
+            "id": "C",
+            "kind": "axis_interval",
+            "from": "x",
+            "to": "rstar",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "C",
+                  "mode": "chip"
+                }
+              ]
+            },
+            "endpoint": {
+              "left": "closed",
+              "right": "open"
+            },
+            "depiction": {
+              "family": "span_band",
+              "boundary": "span-with-outline",
+              "lane": "below-1",
+              "height": 24
+            },
+            "style": {
+              "fill": "#d9efe7",
+              "stroke": "#19755f",
+              "opacity": 0.36
+            },
+            "layout_id": "intervals"
+          },
+          {
+            "id": "charge-sources",
+            "kind": "axis_members",
+            "ids": [
+              "p1",
+              "p2",
+              "pj",
+              "pt"
+            ],
+            "label": "charge sources",
+            "depiction": {
+              "family": "highlighted_nodes"
+            },
+            "style": {
+              "fill": "#fff5dc",
+              "stroke": "#b36b00",
+              "opacity": 0.2
+            }
+          },
+          {
+            "id": "left-gap",
+            "kind": "axis_gap",
+            "gap": "gap-left"
+          },
+          {
+            "id": "right-gap",
+            "kind": "axis_gap",
+            "gap": "gap-right"
+          }
+        ],
+        "relations": [
+          {
+            "id": "A-note",
+            "kind": "annotation",
+            "selection": "A",
+            "label": {
+              "kind": "math",
+              "tex": "A=p_j-l^*",
+              "mode": "label"
+            },
+            "lane": "below-2",
+            "style": {
+              "stroke": "#426b96"
+            },
+            "layout_id": "definitions"
+          },
+          {
+            "id": "B-note",
+            "kind": "annotation",
+            "selection": "B",
+            "label": {
+              "kind": "math",
+              "tex": "B=x-p_j",
+              "mode": "label"
+            },
+            "lane": "below-2",
+            "style": {
+              "stroke": "#a66300"
+            },
+            "layout_id": "definitions"
+          },
+          {
+            "id": "C-note",
+            "kind": "annotation",
+            "selection": "C",
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "math",
+                  "tex": "C=r^*-x",
+                  "mode": "label"
+                }
+              ]
+            },
+            "lane": "below-2",
+            "style": {
+              "stroke": "#19755f"
+            },
+            "layout_id": "definitions"
+          }
+        ],
+        "aggregates": [
+          {
+            "id": "charges-to-x",
+            "source": {
+              "selection": "charge-sources"
+            },
+            "label": {
+              "kind": "rich_text",
+              "runs": [
+                {
+                  "kind": "text",
+                  "text": "严格下降 + "
+                },
+                {
+                  "kind": "math",
+                  "tex": "k",
+                  "mode": "label"
+                },
+                {
+                  "kind": "text",
+                  "text": " 个整数步"
+                }
+              ]
+            },
+            "result_tex": "\\Rightarrow O(k)",
+            "lane": "below-3",
+            "style": {
+              "stroke": "#b36b00"
+            },
+            "target": "x",
+            "relation": "charge",
+            "target_connector": "none",
+            "layout_id": "charges-to-x"
+          }
+        ],
+        "monotone_groups": [
+          {
+            "id": "fixed-x-p-values",
+            "members": [
+              "p1",
+              "p2",
+              "pj",
+              "pt"
+            ],
+            "direction": "decreasing",
+            "lane": "above-3",
+            "span": 68,
+            "projection": true,
+            "polyline": true,
+            "show_member_labels": false,
+            "inequality_placement": "bottom",
+            "value_window": {
+              "lower_rank": 0,
+              "upper_rank": 1,
+              "lower_tex": "a_x-k",
+              "upper_tex": "a_x",
+              "fill": "#fff5dc",
+              "stroke": "#b36b00",
+              "opacity": 0.085,
+              "dash": "4 4",
+              "bracket": {
+                "side": "right",
+                "label": {
+                  "kind": "rich_text",
+                  "runs": [
+                    {
+                      "kind": "math",
+                      "tex": "k",
+                      "mode": "label"
+                    },
+                    {
+                      "kind": "text",
+                      "text": " 个整数步"
+                    }
+                  ]
+                },
+                "offset": 20,
+                "cap": 7
+              },
+              "discrete_levels": {
+                "kind": "integer",
+                "tick_count": 6
+              }
+            },
+            "style": {
+              "stroke": "#b36b00",
+              "marker_fill": "#fffaf0",
+              "marker_radius": 6.2,
+              "stroke_width": 1.7,
+              "projection_opacity": 0.34,
+              "polyline_opacity": 0.82,
+              "window_label_color": "#8a5700",
+              "value_label_size": 10
+            },
+            "inequality_text": "a_{p_1}>a_{p_2}>\\cdots>a_{p_j}>\\cdots>a_{p_t}",
+            "layout_id": "value-sequence",
+            "sequence_id": "charge-sources",
+            "focus_member": "pj",
+            "value_label_placement": "above",
+            "omitted_between": [
+              [
+                "p2",
+                "pj"
+              ],
+              [
+                "pj",
+                "pt"
+              ]
+            ]
+          }
+        ],
+        "value_channel": {
+          "semantic": "a_p",
+          "scale": "ordinal",
+          "sequence": "charge-sources"
+        }
+      },
+      "local_layout": {
+        "axis_lanes": {
+          "minGap": 8,
+          "items": [
+            {
+              "id": "value-sequence",
+              "side": "above",
+              "height": 78,
+              "priority": 10,
+              "preferred_lane": 2
+            },
+            {
+              "id": "intervals",
+              "side": "below",
+              "height": 26,
+              "priority": 9,
+              "preferred_lane": 1
+            },
+            {
+              "id": "definitions",
+              "side": "below",
+              "height": 24,
+              "priority": 7,
+              "preferred_lane": 2
+            },
+            {
+              "id": "charges-to-x",
+              "side": "below",
+              "height": 40,
+              "priority": 10,
+              "preferred_lane": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "receiver-doubling",
+      "kind": "doubling",
+      "zone": "right_middle",
+      "heading": "同一个 q：receiver 规模至少翻倍",
+      "caption": {
+        "kind": "rich_text",
+        "runs": [
+          {
+            "kind": "text",
+            "text": "细线直接连接同一个 receiver；水平对齐只作辅助"
+          }
+        ]
+      },
+      "labels": [
+        {
+          "kind": "math",
+          "tex": "\\ge s",
+          "mode": "label"
+        },
+        {
+          "kind": "math",
+          "tex": "\\ge 2s",
+          "mode": "label"
+        },
+        {
+          "kind": "math",
+          "tex": "\\ge 4s",
+          "mode": "label"
+        },
+        {
+          "kind": "math",
+          "tex": "\\ge 8s",
+          "mode": "label"
+        }
+      ],
+      "conclusion_tex": "O(\\log n)",
+      "step": "2b",
+      "transition_label": "上移一层：规模至少 ×2",
+      "stage_keys": [
+        {
+          "kind": "math",
+          "tex": "u_0",
+          "mode": "label"
+        },
+        {
+          "kind": "math",
+          "tex": "u_1",
+          "mode": "label"
+        },
+        {
+          "kind": "math",
+          "tex": "u_2",
+          "mode": "label"
+        },
+        {
+          "kind": "math",
+          "tex": "u_3",
+          "mode": "label"
+        }
+      ],
+      "fills": [
+        "#eaf7f2",
+        "#eaf7f2",
+        "#eaf7f2",
+        "#eaf7f2"
+      ],
+      "colors": [
+        "#19755f",
+        "#19755f",
+        "#19755f",
+        "#19755f"
+      ],
+      "ceiling_tex": "|R_i|\\le n",
+      "derivation_tex": "2^t s\\le n\\;\\Rightarrow\\;t\\le \\log_2(n/s)",
+      "stage_ids": [
+        "R0",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "align_to_anchors": [
+        "receiver-growth:spine:u0",
+        "receiver-growth:spine:u1",
+        "receiver-growth:spine:u2",
+        "receiver-growth:spine:u3"
+      ],
+      "layout": {
+        "weight": 1.72
+      },
+      "correspondence_colors": [
+        "#c9892b",
+        "#4e9d79",
+        "#6f96d7",
+        "#9b7bdc"
+      ],
+      "correspondence_style": {
+        "width": 1,
+        "opacity": 0.46,
+        "endpoint_radius": 2.2,
+        "source_pad": 3,
+        "source_curve_ratio": 0.42,
+        "target_curve_ratio": 0.24
+      }
+    },
+    {
+      "id": "final",
+      "kind": "formula_result",
+      "zone": "right_bottom",
+      "heading": {
+        "kind": "rich_text",
+        "runs": [
+          {
+            "kind": "text",
+            "text": "综合时间复杂度"
+          }
+        ]
+      },
+      "step": 3,
+      "content": {
+        "kind": "rich_text",
+        "runs": [
+          {
+            "kind": "math",
+            "tex": "n\\cdot O(\\log n)\\cdot O(k)=O(nk\\log n)",
+            "mode": "display"
+          }
+        ]
+      },
+      "caption": "三个乘法因子分别来自外层计数、receiver 层数和固定 x 的 charge 数",
+      "factor_notes": [
+        {
+          "kind": "rich_text",
+          "runs": [
+            {
+              "kind": "math",
+              "tex": "n",
+              "mode": "label"
+            },
+            {
+              "kind": "text",
+              "text": " · 外层因子"
+            }
+          ]
+        },
+        {
+          "kind": "rich_text",
+          "runs": [
+            {
+              "kind": "math",
+              "tex": "O(\\log n)",
+              "mode": "label"
+            },
+            {
+              "kind": "text",
+              "text": " · receiver 层数"
+            }
+          ]
+        },
+        {
+          "kind": "rich_text",
+          "runs": [
+            {
+              "kind": "math",
+              "tex": "O(k)",
+              "mode": "label"
+            },
+            {
+              "kind": "text",
+              "text": " · 固定 x 的 charge"
+            }
+          ]
+        }
+      ],
+      "layout": {
+        "weight": 0.78
+      }
+    }
+  ],
+  "composition": {
+    "gap": 22,
+    "feature_gap": 18,
+    "feature_height": 350,
+    "left_ratio": 0.56,
+    "right_gap": 18
+  },
+  "thesis": {
+    "kind": "rich_text",
+    "runs": [
+      {
+        "kind": "math",
+        "tex": "\\operatorname{work}(p)=O(\\min(B,A+C))",
+        "mode": "display"
+      }
+    ]
+  },
+  "semantic_policy": {
+    "fail_on_error": true
+  },
+  "identity_policy": {
+    "strict": true,
+    "require_cross_panel_bridge": true
+  },
+  "semantic_objects": [
+    {
+      "id": "source:p1",
+      "kind": "source",
+      "label": "p1"
+    },
+    {
+      "id": "source:p2",
+      "kind": "source",
+      "label": "p2"
+    },
+    {
+      "id": "source:pj",
+      "kind": "source",
+      "label": "pj"
+    },
+    {
+      "id": "source:pt",
+      "kind": "source",
+      "label": "pt"
+    },
+    {
+      "id": "target:x",
+      "kind": "target",
+      "label": "x"
+    },
+    {
+      "id": "receiver:R0",
+      "kind": "receiver",
+      "label": "R_0"
+    },
+    {
+      "id": "receiver:R1",
+      "kind": "receiver",
+      "label": "R_1"
+    },
+    {
+      "id": "receiver:R2",
+      "kind": "receiver",
+      "label": "R_2"
+    },
+    {
+      "id": "receiver:R3",
+      "kind": "receiver",
+      "label": "R_3"
+    },
+    {
+      "id": "anchor:q",
+      "kind": "tree-anchor",
+      "label": "q"
+    },
+    {
+      "id": "evidence:value-order",
+      "kind": "relation",
+      "label": "strict value order"
+    },
+    {
+      "id": "evidence:value-window",
+      "kind": "window",
+      "label": "bounded integer value window"
+    },
+    {
+      "id": "bound:charge-count",
+      "kind": "bound",
+      "label": "O(k)"
+    },
+    {
+      "id": "bound:receiver-count",
+      "kind": "bound",
+      "label": "O(log n)"
+    },
+    {
+      "id": "bound:total",
+      "kind": "bound",
+      "label": "O(nk log n)"
+    },
+    {
+      "id": "evidence:receiver-ceiling",
+      "kind": "bound",
+      "label": "receiver size at most n"
+    },
+    {
+      "id": "bound:outer-count",
+      "kind": "bound",
+      "label": "n outer factor"
+    }
+  ],
+  "views": [
+    {
+      "id": "axis:p1:position",
+      "semantic_id": "source:p1",
+      "block_id": "position-axis",
+      "channel": "position",
+      "representation": "axis-point",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-node-id",
+        "value": "p1"
+      }
+    },
+    {
+      "id": "axis:p1:value",
+      "semantic_id": "source:p1",
+      "block_id": "position-axis",
+      "channel": "value",
+      "representation": "value-marker",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-value-point-id",
+        "value": "p1"
+      }
+    },
+    {
+      "id": "axis:p2:position",
+      "semantic_id": "source:p2",
+      "block_id": "position-axis",
+      "channel": "position",
+      "representation": "axis-point",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-node-id",
+        "value": "p2"
+      }
+    },
+    {
+      "id": "axis:p2:value",
+      "semantic_id": "source:p2",
+      "block_id": "position-axis",
+      "channel": "value",
+      "representation": "value-marker",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-value-point-id",
+        "value": "p2"
+      }
+    },
+    {
+      "id": "axis:pj:position",
+      "semantic_id": "source:pj",
+      "block_id": "position-axis",
+      "channel": "position",
+      "representation": "axis-point",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-node-id",
+        "value": "pj"
+      }
+    },
+    {
+      "id": "axis:pj:value",
+      "semantic_id": "source:pj",
+      "block_id": "position-axis",
+      "channel": "value",
+      "representation": "value-marker",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-value-point-id",
+        "value": "pj"
+      }
+    },
+    {
+      "id": "axis:pt:position",
+      "semantic_id": "source:pt",
+      "block_id": "position-axis",
+      "channel": "position",
+      "representation": "axis-point",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-node-id",
+        "value": "pt"
+      }
+    },
+    {
+      "id": "axis:pt:value",
+      "semantic_id": "source:pt",
+      "block_id": "position-axis",
+      "channel": "value",
+      "representation": "value-marker",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-value-point-id",
+        "value": "pt"
+      }
+    },
+    {
+      "id": "axis:x",
+      "semantic_id": "target:x",
+      "block_id": "position-axis",
+      "channel": "position",
+      "representation": "target-point",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-axis-node-id",
+        "value": "x"
+      }
+    },
+    {
+      "id": "axis:value-order",
+      "semantic_id": "evidence:value-order",
+      "block_id": "position-axis",
+      "channel": "relation",
+      "representation": "monotone-polyline",
+      "salience": "primary",
+      "locator": {
+        "attribute": "data-axis-monotone-group-id",
+        "value": "fixed-x-p-values"
+      }
+    },
+    {
+      "id": "axis:value-window",
+      "semantic_id": "evidence:value-window",
+      "block_id": "position-axis",
+      "channel": "range",
+      "representation": "value-window",
+      "salience": "primary",
+      "locator": {
+        "attribute": "data-axis-monotone-group-id",
+        "value": "fixed-x-p-values"
+      }
+    },
+    {
+      "id": "axis:charge-bound",
+      "semantic_id": "bound:charge-count",
+      "block_id": "position-axis",
+      "channel": "bound",
+      "representation": "aggregate-bracket",
+      "salience": "primary",
+      "locator": {
+        "attribute": "data-axis-aggregate-id",
+        "value": "charges-to-x"
+      }
+    },
+    {
+      "id": "tree:q",
+      "semantic_id": "anchor:q",
+      "block_id": "receiver-growth",
+      "channel": "node",
+      "representation": "tree-node",
+      "salience": "primary",
+      "locator": {
+        "block_id": "receiver-growth"
+      }
+    },
+    {
+      "id": "tree:R0",
+      "semantic_id": "receiver:R0",
+      "block_id": "receiver-growth",
+      "channel": "region",
+      "representation": "receiver-scope",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-selection-id",
+        "value": "receiver-range:R0"
+      }
+    },
+    {
+      "id": "doubling:R0",
+      "semantic_id": "receiver:R0",
+      "block_id": "receiver-doubling",
+      "channel": "size-stage",
+      "representation": "doubling-stage",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-correspondence-stage-id",
+        "value": "R0"
+      }
+    },
+    {
+      "id": "tree:R1",
+      "semantic_id": "receiver:R1",
+      "block_id": "receiver-growth",
+      "channel": "region",
+      "representation": "receiver-scope",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-selection-id",
+        "value": "receiver-range:R1"
+      }
+    },
+    {
+      "id": "doubling:R1",
+      "semantic_id": "receiver:R1",
+      "block_id": "receiver-doubling",
+      "channel": "size-stage",
+      "representation": "doubling-stage",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-correspondence-stage-id",
+        "value": "R1"
+      }
+    },
+    {
+      "id": "tree:R2",
+      "semantic_id": "receiver:R2",
+      "block_id": "receiver-growth",
+      "channel": "region",
+      "representation": "receiver-scope",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-selection-id",
+        "value": "receiver-range:R2"
+      }
+    },
+    {
+      "id": "doubling:R2",
+      "semantic_id": "receiver:R2",
+      "block_id": "receiver-doubling",
+      "channel": "size-stage",
+      "representation": "doubling-stage",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-correspondence-stage-id",
+        "value": "R2"
+      }
+    },
+    {
+      "id": "tree:R3",
+      "semantic_id": "receiver:R3",
+      "block_id": "receiver-growth",
+      "channel": "region",
+      "representation": "receiver-scope",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-selection-id",
+        "value": "receiver-range:R3"
+      }
+    },
+    {
+      "id": "doubling:R3",
+      "semantic_id": "receiver:R3",
+      "block_id": "receiver-doubling",
+      "channel": "size-stage",
+      "representation": "doubling-stage",
+      "salience": "proof",
+      "locator": {
+        "attribute": "data-correspondence-stage-id",
+        "value": "R3"
+      }
+    },
+    {
+      "id": "doubling:bound",
+      "semantic_id": "bound:receiver-count",
+      "block_id": "receiver-doubling",
+      "channel": "bound",
+      "representation": "formula-label",
+      "salience": "primary",
+      "locator": {
+        "block_id": "receiver-doubling"
+      }
+    },
+    {
+      "id": "final:bound",
+      "semantic_id": "bound:total",
+      "block_id": "final",
+      "channel": "bound",
+      "representation": "formula-result",
+      "salience": "primary",
+      "locator": {
+        "block_id": "final"
+      }
+    },
+    {
+      "id": "doubling:ceiling",
+      "semantic_id": "evidence:receiver-ceiling",
+      "block_id": "receiver-doubling",
+      "channel": "capacity",
+      "representation": "ceiling-formula",
+      "salience": "primary",
+      "locator": {
+        "block_id": "receiver-doubling"
+      }
+    },
+    {
+      "id": "final:outer-factor",
+      "semantic_id": "bound:outer-count",
+      "block_id": "final",
+      "channel": "factor",
+      "representation": "factor-note",
+      "salience": "support",
+      "locator": {
+        "block_id": "final"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "strict-value-order",
+      "kind": "ordering",
+      "view_ids": [
+        "axis:value-order"
+      ]
+    },
+    {
+      "id": "bounded-value-window",
+      "kind": "range",
+      "view_ids": [
+        "axis:value-window"
+      ]
+    },
+    {
+      "id": "charge-count-O-k",
+      "kind": "bound",
+      "view_ids": [
+        "axis:charge-bound"
+      ]
+    },
+    {
+      "id": "receiver-doubling",
+      "kind": "growth",
+      "view_ids": [
+        "doubling:R0",
+        "doubling:R1",
+        "doubling:R2",
+        "doubling:R3"
+      ]
+    },
+    {
+      "id": "receiver-count-O-log-n",
+      "kind": "bound",
+      "view_ids": [
+        "doubling:bound"
+      ]
+    },
+    {
+      "id": "total-complexity",
+      "kind": "bound",
+      "view_ids": [
+        "final:bound"
+      ]
+    },
+    {
+      "id": "receiver-size-ceiling",
+      "kind": "bound",
+      "view_ids": [
+        "doubling:ceiling"
+      ]
+    },
+    {
+      "id": "outer-count-n",
+      "kind": "bound",
+      "view_ids": [
+        "final:outer-factor"
+      ]
+    }
+  ],
+  "bridges": [
+    {
+      "id": "charge-aggregate",
+      "kind": "aggregate-to-bound",
+      "from": [
+        "strict-value-order",
+        "bounded-value-window"
+      ],
+      "to": [
+        "charge-count-O-k"
+      ],
+      "view_ids": [
+        "axis:value-order",
+        "axis:value-window",
+        "axis:charge-bound"
+      ],
+      "semantic_ids": [
+        "bound:charge-count"
+      ]
+    },
+    {
+      "id": "receiver-correspondence",
+      "kind": "cross-panel-correspondence",
+      "semantic_ids": [
+        "receiver:R0",
+        "receiver:R1",
+        "receiver:R2",
+        "receiver:R3"
+      ],
+      "view_ids": [
+        "tree:R0",
+        "doubling:R0",
+        "tree:R1",
+        "doubling:R1",
+        "tree:R2",
+        "doubling:R2",
+        "tree:R3",
+        "doubling:R3"
+      ]
+    },
+    {
+      "id": "receiver-log-bound",
+      "kind": "growth-to-bound",
+      "from": [
+        "receiver-doubling",
+        "receiver-size-ceiling"
+      ],
+      "to": [
+        "receiver-count-O-log-n"
+      ],
+      "view_ids": [
+        "doubling:R0",
+        "doubling:R1",
+        "doubling:R2",
+        "doubling:R3",
+        "doubling:bound",
+        "doubling:ceiling"
+      ],
+      "semantic_ids": [
+        "bound:receiver-count",
+        "evidence:receiver-ceiling"
+      ]
+    },
+    {
+      "id": "final-product",
+      "kind": "compose-bounds",
+      "from": [
+        "outer-count-n",
+        "charge-count-O-k",
+        "receiver-count-O-log-n"
+      ],
+      "to": [
+        "total-complexity"
+      ],
+      "view_ids": [
+        "final:outer-factor",
+        "axis:charge-bound",
+        "doubling:bound",
+        "final:bound"
+      ],
+      "semantic_ids": [
+        "bound:outer-count",
+        "bound:charge-count",
+        "bound:receiver-count",
+        "bound:total"
+      ]
+    }
+  ],
+  "inferences": [
+    {
+      "id": "charge-count-bound",
+      "premises": [
+        "strict-value-order",
+        "bounded-value-window"
+      ],
+      "conclusion": "charge-count-O-k",
+      "visual_bridge": "charge-aggregate",
+      "mode": "visual",
+      "salience": "primary",
+      "caption_role": "name-only"
+    },
+    {
+      "id": "receiver-count-bound",
+      "premises": [
+        "receiver-doubling",
+        "receiver-size-ceiling"
+      ],
+      "conclusion": "receiver-count-O-log-n",
+      "visual_bridge": "receiver-log-bound",
+      "mode": "visual",
+      "salience": "primary",
+      "caption_role": "name-only"
+    },
+    {
+      "id": "total-bound",
+      "premises": [
+        "outer-count-n",
+        "charge-count-O-k",
+        "receiver-count-O-log-n"
+      ],
+      "conclusion": "total-complexity",
+      "visual_bridge": "final-product",
+      "mode": "visual",
+      "salience": "support",
+      "caption_role": "routine-closure"
+    }
+  ],
+  "sequences": [
+    {
+      "id": "charge-sources",
+      "members": [
+        "source:p1",
+        "source:p2",
+        "source:pj",
+        "source:pt"
+      ],
+      "sampling": "representative",
+      "omitted_between": [
+        [
+          "source:p2",
+          "source:pj"
+        ],
+        [
+          "source:pj",
+          "source:pt"
+        ]
+      ],
+      "order": "position",
+      "channel": {
+        "name": "a_p",
+        "scale": "ordinal"
+      },
+      "block_id": "position-axis",
+      "group_id": "fixed-x-p-values"
+    },
+    {
+      "id": "receiver-stages",
+      "members": [
+        "receiver:R0",
+        "receiver:R1",
+        "receiver:R2",
+        "receiver:R3"
+      ],
+      "sampling": "full",
+      "order": "charge-event",
+      "channel": {
+        "name": "receiver-size-stage",
+        "scale": "ordinal"
+      },
+      "block_id": "receiver-doubling"
+    }
+  ],
+  "state_machine": {
+    "states": [
+      {
+        "id": "S0-position",
+        "active_views": [
+          "axis:p1:position",
+          "axis:p2:position",
+          "axis:pj:position",
+          "axis:pt:position",
+          "axis:x"
+        ]
+      },
+      {
+        "id": "S1-values",
+        "active_views": [
+          "axis:p1:position",
+          "axis:p2:position",
+          "axis:pj:position",
+          "axis:pt:position",
+          "axis:x",
+          "axis:p1:value",
+          "axis:p2:value",
+          "axis:pj:value",
+          "axis:pt:value",
+          "axis:value-order",
+          "axis:value-window"
+        ]
+      },
+      {
+        "id": "S2-charge-bound",
+        "active_views": [
+          "axis:p1:position",
+          "axis:p2:position",
+          "axis:pj:position",
+          "axis:pt:position",
+          "axis:x",
+          "axis:p1:value",
+          "axis:p2:value",
+          "axis:pj:value",
+          "axis:pt:value",
+          "axis:value-order",
+          "axis:value-window",
+          "axis:charge-bound"
+        ]
+      },
+      {
+        "id": "S3-receivers",
+        "active_views": [
+          "axis:p1:position",
+          "axis:p2:position",
+          "axis:pj:position",
+          "axis:pt:position",
+          "axis:x",
+          "axis:p1:value",
+          "axis:p2:value",
+          "axis:pj:value",
+          "axis:pt:value",
+          "axis:value-order",
+          "axis:value-window",
+          "axis:charge-bound",
+          "tree:q",
+          "tree:R0",
+          "tree:R1",
+          "tree:R2",
+          "tree:R3",
+          "doubling:R0",
+          "doubling:R1",
+          "doubling:R2",
+          "doubling:R3",
+          "doubling:bound",
+          "doubling:ceiling"
+        ]
+      },
+      {
+        "id": "S4-final",
+        "active_views": [
+          "axis:p1:position",
+          "axis:p2:position",
+          "axis:pj:position",
+          "axis:pt:position",
+          "axis:x",
+          "axis:p1:value",
+          "axis:p2:value",
+          "axis:pj:value",
+          "axis:pt:value",
+          "axis:value-order",
+          "axis:value-window",
+          "axis:charge-bound",
+          "tree:q",
+          "tree:R0",
+          "tree:R1",
+          "tree:R2",
+          "tree:R3",
+          "doubling:R0",
+          "doubling:R1",
+          "doubling:R2",
+          "doubling:R3",
+          "doubling:bound",
+          "final:bound",
+          "doubling:ceiling",
+          "final:outer-factor"
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "T01",
+        "from": "S0-position",
+        "to": "S1-values",
+        "cause": "expose value order and bounded window",
+        "operator": "reveal",
+        "continuity": [
+          "source:p1",
+          "source:p2",
+          "source:pj",
+          "source:pt",
+          "target:x"
+        ],
+        "layout_continuity": {
+          "weight": 0.86
+        }
+      },
+      {
+        "id": "T12",
+        "from": "S1-values",
+        "to": "S2-charge-bound",
+        "cause": "aggregate evidence to O(k)",
+        "operator": "aggregate",
+        "continuity": [
+          "source:p1",
+          "source:p2",
+          "source:pj",
+          "source:pt",
+          "target:x"
+        ],
+        "layout_continuity": {
+          "weight": 0.9
+        }
+      },
+      {
+        "id": "T23",
+        "from": "S2-charge-bound",
+        "to": "S3-receivers",
+        "cause": "lift from one fixed x to repeated receiver growth",
+        "operator": "abstract",
+        "continuity": [
+          "bound:charge-count"
+        ],
+        "layout_continuity": {
+          "weight": 0.78
+        }
+      },
+      {
+        "id": "T34",
+        "from": "S3-receivers",
+        "to": "S4-final",
+        "cause": "compose multiplicity factors",
+        "operator": "aggregate",
+        "continuity": [
+          "bound:charge-count",
+          "bound:receiver-count"
+        ],
+        "layout_continuity": {
+          "weight": 0.88
+        }
+      }
+    ]
+  },
+  "semantic_zoom": {
+    "budget": 999,
+    "requiredSemanticIds": [
+      "bound:charge-count",
+      "bound:receiver-count",
+      "bound:total",
+      "anchor:q"
+    ]
+  },
+  "composition_constraints": {
+    "feature": {
+      "min_height": 350
+    },
+    "columns": {
+      "left_min_ratio": 0.54,
+      "left_max_ratio": 0.62
+    }
+  },
+  "geometry_policy": {
+    "mode": "preserve-source"
+  },
+  "thesis_note": {
+    "kind": "rich_text",
+    "runs": [
+      {
+        "kind": "text",
+        "text": "局部 work bound；下面做全局计数：固定 "
+      },
+      {
+        "kind": "math",
+        "tex": "x",
+        "mode": "inline"
+      },
+      {
+        "kind": "text",
+        "text": " 计 charge，固定 "
+      },
+      {
+        "kind": "math",
+        "tex": "q",
+        "mode": "inline"
+      },
+      {
+        "kind": "text",
+        "text": " 计 receiver 层数"
+      }
+    ]
+  }
+}

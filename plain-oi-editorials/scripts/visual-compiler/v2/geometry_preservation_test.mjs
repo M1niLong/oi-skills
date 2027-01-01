@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {materializeSemanticScene} from './semantic_scene.mjs';
+const scene=JSON.parse(fs.readFileSync(new URL('./examples/hard-problem-complexity.json',import.meta.url),'utf8'));
+const sourceBlocks=JSON.parse(JSON.stringify(scene.blocks));
+const sourceComposition=JSON.parse(JSON.stringify(scene.composition));
+const x=materializeSemanticScene(scene);
+assert.deepEqual(x.renderScene.blocks,sourceBlocks,'semantic enrichment must preserve production block geometry by default');
+assert.deepEqual(x.renderScene.composition,sourceComposition,'semantic enrichment must preserve source composition by default');
+assert.equal(x.renderScene.__semantic_compiler.geometry_mode,'preserve-source');
+assert.equal(x.compositionDiagnostics.applied,false);
+assert.equal(x.semantic.identity.correspondenceGroups.length>0,true);
+assert.equal(x.semantic.inference.inferences.length>0,true);
+assert.equal(x.semantic.state.states.length>0,true);
+const optIn=materializeSemanticScene({...scene,geometry_policy:{mode:'semantic-layout'}});
+assert.equal(optIn.renderScene.__semantic_compiler.geometry_mode,'semantic-layout');
+assert.equal(optIn.compositionDiagnostics.applied,true);
+console.log('ok semantic ABI preserved without geometry mutation');

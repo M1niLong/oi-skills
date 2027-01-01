@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {normalizeSemanticScene} from './semantic_scene.mjs';
+import {sequenceSegments} from './sequence_semantics.mjs';
+import {solveLocalLanes,continuityAwareLayout} from './constraint_layout.mjs';
+import {routeCorrespondence} from './correspondence_router.mjs';
+import {exportGsap} from './animation_gsap.mjs';
+import {exportManim} from './animation_manim.mjs';
+import {compileMotionPlan} from './motion_plan.mjs';
+const p=new URL('./examples/hard-problem-complexity.json',import.meta.url);const scene=JSON.parse(fs.readFileSync(p,'utf8')),m=normalizeSemanticScene(scene);
+assert.equal(m.qa.pass,true,JSON.stringify(m.qa.issues));assert.ok(m.identity.correspondenceGroups.some(g=>g.semanticId==='receiver:R2'));assert.equal(m.inference.inferences.length>=3,true);const seq=m.sequences.byId.get('charge-sources');assert.deepEqual(sequenceSegments(seq).map(x=>x.kind),['continuous','omitted','omitted']);const lanes=solveLocalLanes([{id:'a',side:'above',height:20,priority:3},{id:'b',side:'above',height:20,priority:2},{id:'c',side:'below',height:20}]);assert.equal(new Set(lanes.items.map(x=>x.lane)).size,3);const stable=continuityAwareLayout({x:{x:100,y:100}},{x:{x:0,y:0}},{weight:.5});assert.equal(stable.x.x,50);const route=routeCorrespondence({from:{x:0,y:0},to:{x:100,y:100},obstacles:[{x1:45,y1:-5,x2:55,y2:60}]});assert.ok(route.points.length>=4);const layouts={};for(const st of m.state.states){layouts[st.id]={};for(const [i,v] of st.activeViews.entries())layouts[st.id][v]={x:i*10,y:i*5,w:20,h:20};}const mp=compileMotionPlan(m.animation,layouts);assert.ok(mp.transitions.length===4);assert.ok(exportGsap(m.animation,{motionPlan:mp}).includes('gsap.timeline'));assert.ok(exportManim(m.animation).includes('class ProofAnimation'));console.log('ok semantic-scene ABI + inference + state + animation + constraints');

@@ -1,0 +1,200 @@
+{
+  "version": "0.1",
+  "grammar": "fixed_identity_growth",
+  "meta": {
+    "title": "同一个 q：每次再次被计费，所在规模必须继续增长",
+    "target": "follow one persistent receiver identity through geometrically growing scopes"
+  },
+  "canvas": {
+    "width": 1200,
+    "height": 800,
+    "padding": 58
+  },
+  "design": {
+    "focus": "q",
+    "root": "u3",
+    "label_lane_width": 195,
+    "minimum_scope_growth": 17,
+    "scope_dash": "7 7"
+  },
+  "scene": {
+    "nodes": [
+      {
+        "id": "u3",
+        "label": "u₃"
+      },
+      {
+        "id": "a3",
+        "label": ""
+      },
+      {
+        "id": "u2",
+        "label": "u₂"
+      },
+      {
+        "id": "b2",
+        "label": ""
+      },
+      {
+        "id": "u1",
+        "label": "u₁"
+      },
+      {
+        "id": "c1",
+        "label": ""
+      },
+      {
+        "id": "u0",
+        "label": "u₀"
+      },
+      {
+        "id": "d0",
+        "label": ""
+      },
+      {
+        "id": "q",
+        "label": "q"
+      }
+    ],
+    "edges": [
+      {
+        "id": "e-u3-a3",
+        "from": "u3",
+        "to": "a3"
+      },
+      {
+        "id": "e-u3-u2",
+        "from": "u3",
+        "to": "u2",
+        "emphasis": true
+      },
+      {
+        "id": "e-u2-b2",
+        "from": "u2",
+        "to": "b2"
+      },
+      {
+        "id": "e-u2-u1",
+        "from": "u2",
+        "to": "u1",
+        "emphasis": true
+      },
+      {
+        "id": "e-u1-c1",
+        "from": "u1",
+        "to": "c1"
+      },
+      {
+        "id": "e-u1-u0",
+        "from": "u1",
+        "to": "u0",
+        "emphasis": true
+      },
+      {
+        "id": "e-u0-d0",
+        "from": "u0",
+        "to": "d0"
+      },
+      {
+        "id": "e-u0-q",
+        "from": "u0",
+        "to": "q",
+        "emphasis": true
+      }
+    ],
+    "groups": [
+      {
+        "id": "scope0",
+        "members": [
+          "u0",
+          "d0",
+          "q"
+        ],
+        "tex": "s",
+        "level": 0
+      },
+      {
+        "id": "scope1",
+        "members": [
+          "u1",
+          "c1",
+          "u0",
+          "d0",
+          "q"
+        ],
+        "tex": "\\ge 2s",
+        "level": 1
+      },
+      {
+        "id": "scope2",
+        "members": [
+          "u2",
+          "b2",
+          "u1",
+          "c1",
+          "u0",
+          "d0",
+          "q"
+        ],
+        "tex": "\\ge 4s",
+        "level": 2
+      },
+      {
+        "id": "scope3",
+        "members": [
+          "u3",
+          "a3",
+          "u2",
+          "b2",
+          "u1",
+          "c1",
+          "u0",
+          "d0",
+          "q"
+        ],
+        "tex": "\\ge 8s",
+        "level": 3
+      }
+    ]
+  },
+  "animation": {
+    "timeline": [
+      {
+        "op": "reveal",
+        "target": "tree",
+        "duration": 0.55
+      },
+      {
+        "op": "emphasize",
+        "target": "q",
+        "duration": 0.5
+      },
+      {
+        "op": "reveal",
+        "target": "scope0",
+        "duration": 0.4
+      },
+      {
+        "op": "transition",
+        "from": "scope0",
+        "to": "scope1",
+        "keepGhost": true,
+        "duration": 0.55
+      },
+      {
+        "op": "transition",
+        "from": "scope1",
+        "to": "scope2",
+        "keepGhost": true,
+        "duration": 0.55
+      },
+      {
+        "op": "transition",
+        "from": "scope2",
+        "to": "scope3",
+        "keepGhost": true,
+        "duration": 0.55
+      }
+    ]
+  }
+}

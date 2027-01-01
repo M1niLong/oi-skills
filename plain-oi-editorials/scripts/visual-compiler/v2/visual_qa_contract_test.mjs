@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const root=path.resolve(here,'../../..');
+const skill=fs.readFileSync(path.join(root,'SKILL.md'),'utf8');
+const qa=fs.readFileSync(path.join(root,'references/visual-qa.md'),'utf8');
+for(const needle of ['Mandatory Rendered-Output Visual QA is a hard gate','visually inspect that actual PNG','repair the scene/compiler, re-render, and inspect again'])if(!skill.includes(needle))throw new Error(`visual QA contract missing from SKILL: ${needle}`);
+for(const needle of ['DRAFT -> RENDERED -> MECHANICAL_PASS -> VISUAL_REVIEW','FAIL -> REPAIR -> RENDERED','latest PNG','matching PNG and SVG'])if(!qa.includes(needle))throw new Error(`visual QA reference missing: ${needle}`);
+console.log('ok mandatory rendered-output visual QA contract');

@@ -1,0 +1,19 @@
+{
+  "interface": {
+    "displayName": "plain-oi-editorials",
+    "shortDescription": "OI editorials and proof-first algorithm visuals.",
+    "longDescription": "OI editorial generation with exact-message delivery; continuation-stable regeneration; user-authoritative math serialization; blocker-driven reasoning; admitted-route de-complexification before route lock; routed explanation plus contestant-surface calibration; and selective paragraph/math/causal surface compaction.",
+    "developerName": "Workspace upload",
+    "category": "Other",
+    "capabilities": [],
+    "defaultPrompt": null
+  },
+  "name": "plain-oi-editorials",
+  "version": "2.5.18",
+  "description": "OI editorial workflows with exact-message delivery, continuation-stable regeneration, user-authoritative math serialization, route de-complexification, and calibrated contestant-style surface compaction.",
+  "author": {
+    "name": "Workspace upload"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

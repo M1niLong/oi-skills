@@ -1,0 +1,32 @@
+{
+  "version":"0.1",
+  "grammar":"aligned_cover",
+  "meta":{"title":"C 侧的每一段，对齐到真正接收它的 light-right subtree"},
+  "canvas":{"width":1200,"height":720,"padding":56},
+  "design":{"cover_tex":"C=C_1+C_2+C_3\\;\\longrightarrow\\;R_1\\cup R_2\\cup R_3"},
+  "scene":{
+    "source_label":"source support",
+    "receiver_family_label":"receiver family",
+    "ranges":[
+      {"id":"C1","tex":"C_1","weight":1.1},
+      {"id":"C2","tex":"C_2","weight":0.8},
+      {"id":"C3","tex":"C_3","weight":1.35}
+    ],
+    "receivers":[
+      {"id":"R1","tex":"R_1"},
+      {"id":"R2","tex":"R_2"},
+      {"id":"R3","tex":"R_3"}
+    ],
+    "mapping":[
+      {"id":"m1","from":"C1","to":"R1"},
+      {"id":"m2","from":"C2","to":"R2"},
+      {"id":"m3","from":"C3","to":"R3"}
+    ]
+  },
+  "animation":{"timeline":[
+    {"op":"reveal","targets":["C1","C2","C3"]},
+    {"op":"reveal","targets":["m1","m2","m3"],"stagger":0.08},
+    {"op":"reveal","targets":["R1","R2","R3"]},
+    {"op":"emphasize","target":"receiver-family"}
+  ]}
+}

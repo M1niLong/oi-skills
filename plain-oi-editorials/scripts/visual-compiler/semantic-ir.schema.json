@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plain-oi-editorials.local/semantic-ir.schema.json",
+  "title": "Plain OI Editorials Visual Semantic IR 0.2",
+  "type": "object",
+  "required": [
+    "version",
+    "model",
+    "program"
+  ],
+  "properties": {
+    "version": {
+      "const": "0.2"
+    },
+    "meta": {
+      "type": "object"
+    },
+    "canvas": {
+      "type": "object"
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "structures"
+      ],
+      "properties": {
+        "structures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/structure"
+          }
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/relation"
+          }
+        }
+      }
+    },
+    "program": {
+      "type": "object",
+      "required": [
+        "layouts"
+      ],
+      "properties": {
+        "frames": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/idObject"
+          }
+        },
+        "layouts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/layout"
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/constraint"
+          }
+        },
+        "encodings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/encoding"
+          }
+        },
+        "view_instances": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/viewInstance"
+          }
+        },
+        "composition": {
+          "type": "object"
+        },
+        "flow": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/flowStep"
+          }
+        }
+      }
+    },
+    "animation": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "idObject": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "exact",
+          "schematic",
+          "derived",
+          "not_applicable"
+        ]
+      }
+    },
+    "node": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/idObject"
+        }
+      ]
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "id",
+        "from",
+        "to"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "structure": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "graph",
+            "grid",
+            "sequence",
+            "geometry"
+          ]
+        },
+        "authority": {
+          "$ref": "#/$defs/authority"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/node"
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          }
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cols": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/idObject"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "selector": {
+      "type": "object",
+      "required": [
+        "op"
+      ],
+      "properties": {
+        "op": {
+          "enum": [
+            "descendants",
+            "path",
+            "cycle",
+            "rect",
+            "interval",
+            "union",
+            "intersection",
+            "difference",
+            "members"
+          ]
+        },
+        "of": {
+          "type": "string"
+        },
+        "root": {
+          "type": "string"
+        },
+        "vertices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer"
+          }
+        },
+        "cols": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer"
+          }
+        },
+        "from": {},
+        "to": {},
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "args": {
+          "type": "array"
+        },
+        "left": {},
+        "right": {}
+      },
+      "additionalProperties": true
+    },
+    "ref": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "selection_ref",
+            "subgraph_ref",
+            "subtree_ref",
+            "path_ref",
+            "cycle_ref",
+            "component_ref",
+            "grid_rect_ref",
+            "grid_cells_ref",
+            "interval_ref",
+            "item_ref",
+            "point_set_ref"
+          ]
+        },
+        "of": {
+          "type": "string"
+        },
+        "authority": {
+          "$ref": "#/$defs/authority"
+        },
+        "selector": {
+          "$ref": "#/$defs/selector"
+        }
+      },
+      "additionalProperties": true
+    },
+    "relation": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "roles"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "roles": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "authority": {
+          "$ref": "#/$defs/authority"
+        },
+        "visual_channels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "layout": {
+      "type": "object",
+      "required": [
+        "structure",
+        "adapter"
+      ],
+      "properties": {
+        "structure": {
+          "type": "string"
+        },
+        "adapter": {
+          "type": "string"
+        },
+        "frame": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "constraint": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "roles"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "align",
+            "order",
+            "near",
+            "separate",
+            "same_baseline",
+            "anchor",
+            "keep_together",
+            "shared_origin",
+            "same_scale"
+          ]
+        },
+        "roles": {
+          "type": "object",
+          "minProperties": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "encoding": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "intent",
+        "channel"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "selection",
+            "relation",
+            "annotation"
+          ]
+        },
+        "intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "channel": {
+          "enum": [
+            "enclose",
+            "highlight",
+            "track",
+            "connect",
+            "align",
+            "compare",
+            "partition",
+            "measure",
+            "focus",
+            "label"
+          ]
+        },
+        "target": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string"
+        },
+        "presentation": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    },
+    "viewInstance": {
+      "type": "object",
+      "required": [
+        "id",
+        "semantic_ref",
+        "identity_bridge"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "semantic_ref": {
+          "type": "string"
+        },
+        "frame": {
+          "type": "string"
+        },
+        "identity_bridge": {
+          "enum": [
+            "transform",
+            "leader",
+            "shared_label",
+            "alignment",
+            "morph",
+            "explicit_link"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "flowStep": {
+      "type": "object",
+      "required": [
+        "id",
+        "proof_edge",
+        "encodings"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "proof_edge": {
+          "type": "string",
+          "minLength": 1
+        },
+        "encodings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "bridge_to_next": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

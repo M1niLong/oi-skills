@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://plain-oi-editorials.local/visual-ir.schema.json",
+  "title": "Plain OI Editorials Visual IR",
+  "type": "object",
+  "required": ["version", "grammar", "scene"],
+  "properties": {
+    "version": {"const": "0.1"},
+    "grammar": {"enum": ["fixed_identity_growth", "aligned_cover", "before_after", "source_to_receiver"]},
+    "meta": {"type": "object"},
+    "canvas": {
+      "type": "object",
+      "properties": {
+        "width": {"type": "number", "minimum": 320},
+        "height": {"type": "number", "minimum": 240},
+        "padding": {"type": "number", "minimum": 0},
+        "background": {"type": "string"}
+      }
+    },
+    "design": {"type": "object"},
+    "scene": {
+      "type": "object",
+      "properties": {
+        "nodes": {"type": "array", "items": {"$ref": "#/$defs/object"}},
+        "edges": {"type": "array", "items": {"$ref": "#/$defs/edge"}},
+        "groups": {"type": "array", "items": {"$ref": "#/$defs/group"}},
+        "ranges": {"type": "array", "items": {"$ref": "#/$defs/object"}},
+        "receivers": {"type": "array", "items": {"$ref": "#/$defs/object"}},
+        "objects": {"type": "array", "items": {"$ref": "#/$defs/object"}},
+        "mapping": {"type": "array", "items": {"$ref": "#/$defs/edge"}}
+      }
+    },
+    "states": {"type": "object"},
+    "animation": {
+      "type": "object",
+      "properties": {
+        "timeline": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["op"],
+            "properties": {
+              "op": {"enum": ["reveal", "hide", "emphasize", "dim", "restore", "transition"]},
+              "target": {"type": "string"},
+              "targets": {"type": "array", "items": {"type": "string"}},
+              "from": {"type": "string"},
+              "to": {"type": "string"},
+              "duration": {"type": "number", "minimum": 0},
+              "stagger": {"type": "number", "minimum": 0},
+              "keepGhost": {"type": "boolean"}
+            },
+            "additionalProperties": true
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "object": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "label": {"type": "string"}, "tex": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "edge": {
+      "type": "object",
+      "required": ["id", "from", "to"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "from": {"type": "string"}, "to": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "group": {
+      "type": "object",
+      "required": ["id", "members"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "members": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "label": {"type": "string"}, "tex": {"type": "string"}},
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

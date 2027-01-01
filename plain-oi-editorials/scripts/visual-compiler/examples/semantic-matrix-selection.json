@@ -1,0 +1,21 @@
+{
+  "version": "0.2",
+  "meta": {"title":"One selection engine, matrix region"},
+  "canvas": {"width": 900, "height": 620, "padding": 70},
+  "model": {
+    "structures": [
+      {"id":"M","kind":"grid","rows":5,"cols":7,"authority":{"order":"exact","metric":"schematic"}}
+    ],
+    "refs": [
+      {"id":"block","kind":"grid_rect_ref","of":"M","rows":[1,3],"cols":[2,5],"authority":{"membership":"exact","boundary":"schematic"}}
+    ],
+    "relations": []
+  },
+  "program": {
+    "layouts": [{"structure":"M","adapter":"grid","frame":"main","gap":5}],
+    "encodings": [
+      {"id":"show-block","kind":"selection","target":"block","intent":"grouping","channel":"enclose","presentation":{"family":"auto"}}
+    ],
+    "composition": {"world_policy":"single_shared_world"}
+  }
+}

@@ -1,0 +1,17 @@
+import {validateSemanticIR} from './semantic_ir.mjs';
+import {validateArtDirection} from './art_direction.mjs';
+
+export const SUPPORTED_GRAMMARS = new Set(['fixed_identity_growth','aligned_cover','before_after','source_to_receiver']);
+function assert(cond,msg){if(!cond)throw new Error(`Visual IR error: ${msg}`);}
+export function validateIR(ir){
+  if(ir?.version==='0.2'){const out=validateSemanticIR(ir);validateArtDirection(out);return out;}
+  assert(ir&&typeof ir==='object','root must be an object');assert(ir.version==='0.1','version must be "0.1" or "0.2"');assert(typeof ir.grammar==='string'&&SUPPORTED_GRAMMARS.has(ir.grammar),`unsupported grammar ${JSON.stringify(ir.grammar)}`);assert(ir.scene&&typeof ir.scene==='object','scene is required');const ids=new Set();
+  for(const bucket of ['nodes','edges','groups','ranges','receivers','objects'])for(const obj of ir.scene[bucket]??[]){assert(obj&&typeof obj==='object',`${bucket} entries must be objects`);assert(typeof obj.id==='string'&&obj.id.length>0,`${bucket} entry missing stable id`);assert(!ids.has(obj.id),`duplicate stable id ${obj.id}`);ids.add(obj.id);}
+  if(ir.grammar==='fixed_identity_growth'){assert(Array.isArray(ir.scene.nodes)&&ir.scene.nodes.length>0,'fixed_identity_growth requires scene.nodes');assert(Array.isArray(ir.scene.edges),'fixed_identity_growth requires scene.edges');assert(Array.isArray(ir.scene.groups)&&ir.scene.groups.length>0,'fixed_identity_growth requires scene.groups');const focus=ir.design?.focus;assert(typeof focus==='string','fixed_identity_growth requires design.focus');assert(ids.has(focus),`focus ${focus} is not a known object`);for(const g of ir.scene.groups){assert(Array.isArray(g.members)&&g.members.length>0,`group ${g.id} needs members`);for(const m of g.members)assert(ids.has(m),`group ${g.id} references unknown member ${m}`);}}
+  if(ir.grammar==='aligned_cover'){assert(Array.isArray(ir.scene.ranges)&&ir.scene.ranges.length>0,'aligned_cover requires scene.ranges');assert(Array.isArray(ir.scene.receivers)&&ir.scene.receivers.length>0,'aligned_cover requires scene.receivers');}
+  if(ir.grammar==='before_after'){assert(Array.isArray(ir.scene.objects)&&ir.scene.objects.length>0,'before_after requires scene.objects');assert(ir.states?.before&&ir.states?.after,'before_after requires states.before and states.after');}
+  if(ir.grammar==='source_to_receiver'){assert(Array.isArray(ir.scene.objects)&&ir.scene.objects.length>1,'source_to_receiver requires scene.objects');assert(Array.isArray(ir.scene.edges)&&ir.scene.edges.length>0,'source_to_receiver requires scene.edges');}
+  validateAnimation(ir);return ir;
+}
+function validateAnimation(ir){const a=ir.animation;if(!a)return;assert(typeof a==='object','animation must be an object');if(a.timeline){assert(Array.isArray(a.timeline),'animation.timeline must be an array');for(const [i,step] of a.timeline.entries()){assert(step&&typeof step==='object',`animation.timeline[${i}] must be an object`);assert(typeof step.op==='string',`animation.timeline[${i}] missing op`);for(const t of step.targets??(step.target?[step.target]:[]))if(typeof t!=='string')throw new Error(`Visual IR error: animation target at step ${i} must be a string`);}}}
+export function normalizeCanvas(ir){return{width:Number(ir.canvas?.width??1200),height:Number(ir.canvas?.height??800),padding:Number(ir.canvas?.padding??56),background:ir.canvas?.background??'#ffffff'};}

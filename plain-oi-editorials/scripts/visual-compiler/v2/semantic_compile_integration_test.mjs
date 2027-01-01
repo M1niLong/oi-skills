@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {validateSpec,compile} from './compile_semantic.mjs';
+const scene=JSON.parse(fs.readFileSync(new URL('./examples/hard-problem-complexity.json',import.meta.url),'utf8'));
+const validated=validateSpec(scene),out=compile(validated);
+assert.equal(validated.semantic.qa.pass,true,JSON.stringify(validated.semantic.qa.issues));
+assert.match(out.svg,/data-semantic-scene-abi="1\.0"/);
+assert.match(out.svg,/data-view-ids="[^"]*axis:pj:position/);
+assert.match(out.svg,/data-view-ids="[^"]*axis:pj:value/);
+assert.match(out.svg,/data-view-ids="[^"]*axis:charge-bound/);
+assert.ok(out.html.includes('__SEMANTIC_VIEW_LAYOUT__'));
+assert.equal(out.semanticDiagnostics.qa.captionAblationPass,true);
+console.log('ok semantic compiler integration + DOM view tagging + layout snapshot');

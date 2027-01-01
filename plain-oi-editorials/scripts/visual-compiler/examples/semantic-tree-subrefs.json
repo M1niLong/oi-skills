@@ -1,0 +1,265 @@
+{
+  "version": "0.2",
+  "meta": {
+    "title": "Canonical tree + semantic subtree refs"
+  },
+  "canvas": {
+    "width": 1100,
+    "height": 760,
+    "padding": 54
+  },
+  "model": {
+    "structures": [
+      {
+        "id": "T",
+        "kind": "graph",
+        "root": "u3",
+        "authority": {
+          "topology": "exact",
+          "metric": "schematic"
+        },
+        "nodes": [
+          {
+            "id": "u3",
+            "label": "u₃"
+          },
+          {
+            "id": "u2",
+            "label": "u₂"
+          },
+          {
+            "id": "u1",
+            "label": "u₁"
+          },
+          {
+            "id": "u0",
+            "label": "u₀"
+          },
+          {
+            "id": "r3",
+            "label": ""
+          },
+          {
+            "id": "r2",
+            "label": ""
+          },
+          {
+            "id": "r1",
+            "label": ""
+          },
+          {
+            "id": "r0",
+            "label": ""
+          },
+          {
+            "id": "a3",
+            "label": ""
+          },
+          {
+            "id": "a2",
+            "label": ""
+          },
+          {
+            "id": "a1",
+            "label": ""
+          },
+          {
+            "id": "a0",
+            "label": ""
+          },
+          {
+            "id": "q",
+            "label": "q",
+            "focus": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "e32",
+            "from": "u3",
+            "to": "u2"
+          },
+          {
+            "id": "e21",
+            "from": "u2",
+            "to": "u1"
+          },
+          {
+            "id": "e10",
+            "from": "u1",
+            "to": "u0"
+          },
+          {
+            "id": "e3r",
+            "from": "u3",
+            "to": "r3"
+          },
+          {
+            "id": "e2r",
+            "from": "u2",
+            "to": "r2"
+          },
+          {
+            "id": "e1r",
+            "from": "u1",
+            "to": "r1"
+          },
+          {
+            "id": "e0r",
+            "from": "u0",
+            "to": "r0"
+          },
+          {
+            "id": "e3a",
+            "from": "r3",
+            "to": "a3"
+          },
+          {
+            "id": "e2a",
+            "from": "r2",
+            "to": "a2"
+          },
+          {
+            "id": "e1a",
+            "from": "r1",
+            "to": "a1"
+          },
+          {
+            "id": "e0a",
+            "from": "r0",
+            "to": "a0"
+          },
+          {
+            "id": "erq",
+            "from": "r2",
+            "to": "q"
+          }
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "id": "R3",
+        "kind": "subtree_ref",
+        "of": "T",
+        "root": "r3",
+        "authority": {
+          "membership": "exact",
+          "shape": "schematic"
+        }
+      },
+      {
+        "id": "R2",
+        "kind": "subtree_ref",
+        "of": "T",
+        "root": "r2",
+        "authority": {
+          "membership": "exact",
+          "shape": "schematic"
+        }
+      },
+      {
+        "id": "R1",
+        "kind": "subtree_ref",
+        "of": "T",
+        "root": "r1",
+        "authority": {
+          "membership": "exact",
+          "shape": "schematic"
+        }
+      },
+      {
+        "id": "R0",
+        "kind": "subtree_ref",
+        "of": "T",
+        "root": "r0",
+        "authority": {
+          "membership": "exact",
+          "shape": "schematic"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "id": "contains-q",
+        "kind": "containment",
+        "roles": {
+          "container": "R2",
+          "contained": "q"
+        },
+        "authority": {
+          "membership": "exact"
+        }
+      }
+    ]
+  },
+  "program": {
+    "layouts": [
+      {
+        "structure": "T",
+        "adapter": "rooted_tree",
+        "frame": "main",
+        "root": "u3"
+      }
+    ],
+    "encodings": [
+      {
+        "id": "show-R2",
+        "kind": "selection",
+        "target": "R2",
+        "intent": "grouping",
+        "channel": "enclose",
+        "presentation": {
+          "family": "auto"
+        }
+      },
+      {
+        "id": "focus-q",
+        "kind": "selection",
+        "target": "q",
+        "intent": "focus",
+        "channel": "focus",
+        "presentation": {
+          "family": "auto"
+        }
+      }
+    ],
+    "composition": {
+      "world_policy": "single_shared_world",
+      "salience_order": [
+        "show-R2",
+        "focus-q"
+      ]
+    },
+    "flow": [
+      {
+        "id": "step-receiver",
+        "proof_edge": "pick one real receiver subtree",
+        "encodings": [
+          "show-R2"
+        ],
+        "bridge_to_next": "R2"
+      },
+      {
+        "id": "step-q",
+        "proof_edge": "the same receiver contains persistent q",
+        "encodings": [
+          "focus-q"
+        ],
+        "bridge_to_next": "q"
+      }
+    ]
+  },
+  "animation": {
+    "timeline": [
+      {
+        "op": "reveal",
+        "target": "tree"
+      },
+      {
+        "op": "emphasize",
+        "target": "q"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "plain-oi-editorials/semantic-scene-1.0",
+  "title": "Semantic Scene ABI 1.0",
+  "type": "object",
+  "properties": {
+    "semantic_objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "proof_critical": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "views": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "semantic_id",
+          "channel"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "semantic_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "block_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "channel": {
+            "type": "string"
+          },
+          "representation": {
+            "type": "string"
+          },
+          "salience": {
+            "enum": [
+              "primary",
+              "proof",
+              "support",
+              "context",
+              "decorative"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "bridges": {
+      "type": "array"
+    },
+    "inferences": {
+      "type": "array"
+    },
+    "sequences": {
+      "type": "array"
+    },
+    "state_machine": {
+      "type": "object",
+      "properties": {
+        "states": {
+          "type": "array"
+        },
+        "transitions": {
+          "type": "array"
+        }
+      },
+      "additionalProperties": true
+    },
+    "semantic_zoom": {
+      "type": "object"
+    },
+    "composition_constraints": {
+      "type": "object"
+    },
+    "geometry_policy": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "preserve-source",
+            "semantic-layout"
+          ]
+        },
+        "allow_semantic_layout_mutation": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

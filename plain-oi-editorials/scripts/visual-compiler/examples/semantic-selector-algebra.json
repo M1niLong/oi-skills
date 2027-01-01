@@ -1,0 +1,31 @@
+{
+  "version": "0.2",
+  "meta": {"title":"Selector algebra over one canonical sequence"},
+  "canvas": {"width": 900, "height": 360, "padding": 60},
+  "model": {
+    "structures": [
+      {"id":"A","kind":"sequence","items":[{"id":"a"},{"id":"b"},{"id":"c"},{"id":"d"},{"id":"e"}],"authority":{"order":"exact","metric":"schematic"}}
+    ],
+    "refs": [
+      {
+        "id":"keep",
+        "kind":"selection_ref",
+        "of":"A",
+        "selector":{
+          "op":"difference",
+          "left":{"op":"interval","from":"a","to":"e"},
+          "right":{"op":"members","members":["c"]}
+        },
+        "authority":{"membership":"exact","shape":"schematic"}
+      }
+    ],
+    "relations": []
+  },
+  "program": {
+    "layouts": [{"structure":"A","adapter":"sequence","frame":"main"}],
+    "encodings": [
+      {"id":"show-keep","kind":"selection","target":"keep","intent":"focus-members","channel":"highlight","presentation":{"family":"auto"}}
+    ],
+    "composition":{"world_policy":"single_shared_world"}
+  }
+}
