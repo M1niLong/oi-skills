@@ -1,0 +1,13 @@
+interface:
+  display_name: 算法竞赛出题
+  short_description: 创作 OI 与 ICPC 风格题目，探索新颖结构、验证解法并检查相似题
+  default_prompt: 请使用 $create-contest-problems，先与我确认要求，再创作并验证一道有趣、新颖的算法竞赛题。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
